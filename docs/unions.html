@@ -3,144 +3,132 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Unions & Pay Grades | Project10</title>
+  <title>Pay &amp; unions | Chicago Workforce Risk &amp; Classification Analysis</title>
+  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
-  <header class="site-header compact-header">
-    <div class="container nav-wrap">
-      <div>
-        <p class="site-kicker">Project10</p>
-        <h1 class="site-title">Unions & Pay Grades</h1>
+<body class="tone-unions">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
+    <div class="container header-inner">
+      <div class="title-paper">
+        <p class="site-kicker">Project10 &middot; Built from public records</p>
+        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
         <p class="site-subtitle">
-          Public labor agreement context, pay schedule references, and compensation structure signals.
+          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
+          named and paid consistently, explained in plain language.
         </p>
       </div>
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="workforce.html">Workforce</a>
-        <a href="classification.html">Classification</a>
-        <a href="governance.html">Governance Context</a>
-        <a href="unions.html" class="active">Unions & Pay Grades</a>
-        <a href="financial.html">Financial Context</a>
-        <a href="structure.html">2022 Structural Signals</a>
-        <a href="methods.html">Methods</a>
-        <a href="sources.html">Sources</a>
-      </nav>
     </div>
+    <div class="header-spacer"></div>
+    <nav class="site-nav" aria-label="Site sections">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" style="--dot:var(--tangerine)"><span class="dot" aria-hidden="true"></span>Home</a></li>
+          <li><a href="workforce.html" style="--dot:var(--yellow)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
+          <li><a href="classification.html" style="--dot:var(--orange)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
+          <li><a href="unions.html" style="--dot:var(--red)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
+          <li><a href="financial.html" style="--dot:var(--pink)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
+          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
+          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="methods.html" style="--dot:var(--blue)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
+          <li><a href="sources.html" style="--dot:#9aa6d6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
+          <li><a href="glossary.html" style="--dot:var(--lime)"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main class="container page-shell">
-    <section class="page-intro">
-      <p class="eyebrow">Section 4</p>
-      <h2>Adding labor and pay structure context without overstating the data</h2>
-      <p>
-        This section uses public labor agreement references, pay schedule materials,
-        and classification/pay-plan context to interpret compensation structure more realistically.
-        The goal is not to assign every employee to a definitive bargaining unit, but to show
-        how publicly documented labor frameworks can inform workforce analysis.
-      </p>
+  <main id="main" class="container page-shell">
+    <section class="paper stacked intro">
+      <p class="eyebrow">Part 3 &middot; Pay &amp; unions</p>
+      <h2>How do union contracts and pay tables shape what people earn?</h2>
+      <p class="in-short"><b>In short:</b> Many City jobs are covered by union contracts (<a class="term" href="glossary.html#cba" data-tip="A contract between the City and a union that sets pay, benefits and working rules for the workers it covers.">collective bargaining agreements</a>) and official <a class="term" href="glossary.html#pay-grade" data-tip="A published table that sets the pay range or steps for a group of jobs.">pay grades</a>. We use those public documents to understand why pay looks the way it does.</p>
+      <div class="why">
+        <h3>Why this matters</h3>
+        <p>Salaries alone don't tell the whole story. A pay gap between two similar jobs might be explained by different contracts or pay steps. Knowing this keeps comparisons fair and avoids false alarms.</p>
+      </div>
     </section>
-
-    <section class="kpi-grid">
-      <article class="kpi-card">
-        <span class="kpi-label">Union Context References</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Count of public labor or bargaining references reviewed for this section.</p>
+    <h2 class="section-title">What we're measuring</h2>
+    <p class="section-lead">These are the numbers this part will report.</p>
+    <section class="grid four">
+      <article class="paper measure">
+        <span class="label">Union documents reviewed</span>
+        <p class="question">How many public union contracts or labor references were used?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Pay Grade References</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Published pay schedules or grade structures used as compensation context.</p>
+      <article class="paper measure">
+        <span class="label">Pay tables used</span>
+        <p class="question">How many published pay schedules or grade tables were used?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Manual Review Required</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Roles requiring interpretation rather than direct union or grade assignment.</p>
+      <article class="paper measure">
+        <span class="label">Jobs needing a human check</span>
+        <p class="question">How many jobs couldn't be clearly linked to a union or pay grade?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Compensation Structure Signal</span>
-        <strong class="kpi-value">Moderate</strong>
-        <p class="kpi-note">Illustrative signal reflecting pay structure complexity across role groups.</p>
-      </article>
-    </section>
-
-    <section class="two-column">
-      <article class="content-card">
-        <h3>Union and Bargaining Context</h3>
-        <p>
-          Use this section to summarize how public labor agreement materials relate to employee groups,
-          role families, or compensation structures. Where a clean one-to-one employee assignment is not possible,
-          keep the analysis at the role-group or schedule-reference level.
-        </p>
-        <div class="chart-box">Union context chart placeholder</div>
-      </article>
-
-      <article class="content-card">
-        <h3>Pay Grade and Schedule Context</h3>
-        <p>
-          Use this section to organize published salary schedules, grade references,
-          or step-based pay structures into a usable analytical layer. This is especially useful
-          for comparing raw pay fields against documented compensation frameworks.
-        </p>
-        <div class="chart-box">Pay grade chart placeholder</div>
+      <article class="paper measure">
+        <span class="label">How complex the pay structure is</span>
+        <p class="question">Do job groups follow a few simple pay structures, or many overlapping ones?</p>
+        <span class="status read">Early read: Moderate</span>
       </article>
     </section>
-
-    <section class="content-card">
-      <h3>Direct Source Inputs Used Here</h3>
+    <section class="grid two">
+      <article class="paper">
+        <h3>Union contract context</h3>
+        <p>This shows how public union contracts relate to job groups and pay. When a job can't be cleanly matched to one <a class="term" href="glossary.html#bargaining-unit" data-tip="The group of jobs that a particular union contract covers.">bargaining unit</a>, we keep the analysis at the job-group level instead of guessing.</p>
+        <div class="chart-note"><strong>Chart coming: job groups by related union contract</strong>Which contracts relate to which job families.</div>
+      </article>
+      <article class="paper">
+        <h3>Pay grades and steps</h3>
+        <p>Official pay tables set ranges or steps for each grade. Lining up actual published pay against these tables shows whether pay follows the expected structure.</p>
+        <div class="chart-note"><strong>Chart coming: published pay compared with official pay ranges</strong>Each job group's pay plotted against its expected range.</div>
+      </article>
+    </section>
+    <section class="grid two">
+      <article class="paper">
+        <h3>Where the information comes from</h3>
+        <ul class="plain-list">
+          <li><b>Public union contracts</b></li>
+          <li><b>Published classification and pay-plan documents</b></li>
+          <li><b>Job titles and pay</b> from the employee list</li>
+          <li><b>Published pay schedules and grade tables</b></li>
+        </ul>
+      </article>
+      <article class="paper">
+        <h3>What we add or calculate</h3>
+        <ul class="plain-list">
+          <li><b>Union contract link</b> where the public record supports it <span class="tech">bargaining_context_flag</span></li>
+          <li><b>Pay table reference</b> for each job group <span class="tech">pay_schedule_reference</span></li>
+          <li><b>Pay grade or band</b> <span class="tech">pay_grade_or_band_reference</span></li>
+          <li><b>Needs human check</b> flag <span class="tech">manual_review_required</span></li>
+          <li><b>Pay structure complexity</b> score <span class="tech">compensation_structure_signal</span></li>
+        </ul>
+      </article>
+    </section>
+    <section class="paper">
+      <h3>How to read this page</h3>
       <ul>
-        <li>Public collective bargaining agreement materials</li>
-        <li>Published classification and pay-plan references</li>
-        <li>Public job title and compensation fields from the employee dataset</li>
-        <li>Published salary schedule or pay-grade materials where applicable</li>
+        <li>Union documents are used as background for pay, not as an exact list of who belongs to which union.</li>
+        <li>We only link a job to a union when the public record clearly supports it.</li>
+        <li>Each link is labeled as a fact, reasoned, or an early read.</li>
       </ul>
     </section>
-
-    <section class="content-card">
-      <h3>Derived Fields Used Here</h3>
-      <ul>
-        <li><code>bargaining_context_flag</code></li>
-        <li><code>pay_schedule_reference</code></li>
-        <li><code>pay_grade_or_band_reference</code></li>
-        <li><code>manual_review_required</code></li>
-        <li><code>compensation_structure_signal</code></li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Suggested Interpretation Standard</h3>
-      <ul>
-        <li>Use union materials as contextual compensation and labor-structure references.</li>
-        <li>Do not assign every employee to a union unless the public record clearly supports it.</li>
-        <li>Use pay grades and schedules as reference layers, not as a substitute for internal payroll systems.</li>
-        <li>Document where the analysis is direct, inferred, or exploratory.</li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Why This Matters for Risk Analysis</h3>
-      <p>
-        Compensation structure is shaped by more than raw salaries alone. Union agreements,
-        pay schedules, and grade structures can affect comparability, labor-cost planning,
-        compensation governance, and the realism of workforce analysis. Including that layer
-        makes the project more grounded in how public-sector compensation actually works.
-      </p>
-    </section>
-
-    <section class="content-card note-card">
-      <h3>Limitation</h3>
-      <p>
-        Union and pay-grade information on this page is presented as a public reference layer.
-        It should not be read as a complete employee-by-employee bargaining-unit assignment
-        or a definitive internal payroll classification file.
-      </p>
+    <section class="paper keep-in-mind">
+      <h3>Keep in mind</h3>
+      <p>This page is a public reference layer. It is not a complete employee-by-employee union list or the City's internal payroll system.</p>
     </section>
   </main>
 
   <footer class="site-footer">
+    <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 • Unions & Pay Grades</p>
+      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 

@@ -3,127 +3,107 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sources | Project10</title>
+  <title>Sources | Chicago Workforce Risk &amp; Classification Analysis</title>
+  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
-  <header class="site-header compact-header">
-    <div class="container nav-wrap">
-      <div>
-        <p class="site-kicker">Project10</p>
-        <h1 class="site-title">Sources</h1>
+<body class="tone-sources">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
+    <div class="container header-inner">
+      <div class="title-paper">
+        <p class="site-kicker">Project10 &middot; Built from public records</p>
+        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
         <p class="site-subtitle">
-          Public datasets, reference materials, and documentation notes used in the project.
+          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
+          named and paid consistently, explained in plain language.
         </p>
       </div>
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="workforce.html">Workforce</a>
-        <a href="classification.html">Classification</a>
-        <a href="governance.html">Governance Context</a>
-        <a href="structure.html">2022 Structural Signals</a>
-        <a href="methods.html">Methods</a>
-        <a href="sources.html" class="active">Sources</a>
-      </nav>
     </div>
+    <div class="header-spacer"></div>
+    <nav class="site-nav" aria-label="Site sections">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" style="--dot:var(--tangerine)"><span class="dot" aria-hidden="true"></span>Home</a></li>
+          <li><a href="workforce.html" style="--dot:var(--yellow)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
+          <li><a href="classification.html" style="--dot:var(--orange)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
+          <li><a href="unions.html" style="--dot:var(--red)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
+          <li><a href="financial.html" style="--dot:var(--pink)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
+          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
+          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="methods.html" style="--dot:var(--blue)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
+          <li><a href="sources.html" style="--dot:#9aa6d6" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Sources</a></li>
+          <li><a href="glossary.html" style="--dot:var(--lime)"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main class="container page-shell">
-    <section class="page-intro">
-      <p class="eyebrow">Documentation</p>
-      <h2>Public source inventory</h2>
-      <p>
-        This project uses a combination of structured public datasets and supporting reference documents.
-        The goal is to preserve a clear record of what each source contributes to the analysis.
-      </p>
+  <main id="main" class="container page-shell">
+    <section class="paper stacked intro">
+      <p class="eyebrow">Behind the scenes</p>
+      <h2>Where the information comes from</h2>
+      <p class="in-short"><b>In short:</b> Everything on this site comes from information the City of Chicago makes public: data files anyone can download, plus budgets, pay plans and policy documents.</p>
+      <div class="why">
+        <h3>Why this matters</h3>
+        <p>Listing each source and what it was used for lets anyone retrace the work and judge how much to rely on each finding.</p>
+      </div>
+    </section>
+    <section class="grid two">
+      <article class="paper">
+        <h3>Employee and job data</h3>
+        <ul class="plain-list">
+          <li><b>Current Employee Names, Salaries, and Position Titles</b><br />The main employee list. Used for headcounts, departments, job titles and pay.</li>
+          <li><b>Workforce Vacancies</b><br />The City's list of open jobs. Used to measure where seats are empty.</li>
+        </ul>
+      </article>
+      <article class="paper">
+        <h3>Job classification and pay</h3>
+        <ul class="plain-list">
+          <li><b>Classification and Pay Plan documents</b><br />Used to clean up titles, group similar jobs and link titles to pay levels.</li>
+          <li><b>Job specifications and related references</b><br />Job descriptions that help decide which jobs belong together.</li>
+        </ul>
+      </article>
+      <article class="paper">
+        <h3>Hiring rules and oversight</h3>
+        <ul class="plain-list">
+          <li><b>Public hiring plans and policy documents</b><br />Background for understanding how each kind of job is filled and reviewed.</li>
+          <li><b>Public settlement or role-status references</b><br />Used carefully to link jobs to hiring-rule categories.</li>
+        </ul>
+      </article>
+      <article class="paper">
+        <h3>2022 budgets and plans</h3>
+        <ul class="plain-list">
+          <li><b>Budget and appropriations documents</b><br />Department-level background on staffing and how the City was organized.</li>
+          <li><b>Funding, recovery and modernization documents</b><br />Clues about growth in public health and technology.</li>
+        </ul>
+      </article>
     </section>
 
-    <section class="content-card">
-      <h3>Public Data Sources</h3>
-      <p>
-        All analysis on this site is based on publicly available City of Chicago data and municipal documentation,
-        supplemented by documented derived fields and bounded interpretation rules.
-      </p>
-    </section>
-
-    <section class="content-card">
-      <h3>Core Workforce Data</h3>
+    <section class="paper">
+      <h3>How sources are recorded</h3>
       <ul>
-        <li>
-          <strong>Current Employee Names, Salaries, and Position Titles</strong><br />
-          Base workforce dataset used for employee counts, departments, public titles, and compensation fields.
-        </li>
-        <li>
-          <strong>Workforce Vacancies</strong><br />
-          Used to assess staffing-gap pressure and department-level vacancy concentration.
-        </li>
+        <li>Each source's exact title, publisher and the date it was accessed are recorded.</li>
+        <li>We note whether it's a data file, PDF, memo or web page.</li>
+        <li>We note which finding each source supports.</li>
+        <li>Anything copied by hand or inferred is tracked separately from the original facts.</li>
       </ul>
     </section>
-
-    <section class="content-card">
-      <h3>Classification and Compensation References</h3>
-      <ul>
-        <li>
-          <strong>Classification and Pay Plan materials</strong><br />
-          Used to support title normalization, role grouping, and classification crosswalk logic.
-        </li>
-        <li>
-          <strong>Job Specifications and related references</strong><br />
-          Used as descriptive support for interpreting title groupings and role families.
-        </li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Governance Context Materials</h3>
-      <ul>
-        <li>
-          <strong>Public governance and hiring-plan materials</strong><br />
-          Used as context for role-status interpretation and control-oriented review.
-        </li>
-        <li>
-          <strong>Public settlement or role-status reference materials</strong><br />
-          Used where relevant to map governance-related categories cautiously.
-        </li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>2022 Structural Evidence Layer</h3>
-      <ul>
-        <li>
-          <strong>Budget and appropriations materials</strong><br />
-          Used as department-level staffing and structural context, not as complete org-chart data.
-        </li>
-        <li>
-          <strong>Funding, recovery, and transformation materials</strong><br />
-          Used as evidence for structural signals related to public-health expansion and modernization.
-        </li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Documentation Standard</h3>
-      <ul>
-        <li>Record exact source title, publisher, and date accessed.</li>
-        <li>Note whether the source is a dataset, PDF, memo, or webpage.</li>
-        <li>Document what analytical field or interpretation the source supports.</li>
-        <li>Track manual extraction or inferred logic separately from raw source facts.</li>
-      </ul>
-    </section>
-
-    <section class="content-card note-card">
-      <h3>Limitation</h3>
-      <p>
-        Some sources used in this project are structured datasets, while others are PDFs or contextual documents.
-        Structural and governance findings are therefore based on documented interpretation rather than a single unified master dataset.
-      </p>
+    <section class="paper keep-in-mind">
+      <h3>Keep in mind</h3>
+      <p>Some sources are neat data tables while others are PDFs and reports. Findings about hiring rules and 2022 changes therefore rely on documented interpretation, not one single master dataset.</p>
     </section>
   </main>
 
   <footer class="site-footer">
+    <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 • Sources</p>
+      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 

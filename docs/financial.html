@@ -3,161 +3,143 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Financial Context | Project10</title>
+  <title>Costs | Chicago Workforce Risk &amp; Classification Analysis</title>
+  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
-  <header class="site-header compact-header">
-    <div class="container nav-wrap">
-      <div>
-        <p class="site-kicker">Project10</p>
-        <h1 class="site-title">Financial Context</h1>
+<body class="tone-financial">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
+    <div class="container header-inner">
+      <div class="title-paper">
+        <p class="site-kicker">Project10 &middot; Built from public records</p>
+        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
         <p class="site-subtitle">
-          Compensation cost signals, staffing-related financial context, and budget-oriented interpretation.
+          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
+          named and paid consistently, explained in plain language.
         </p>
       </div>
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="workforce.html">Workforce</a>
-        <a href="classification.html">Classification</a>
-        <a href="governance.html">Governance Context</a>
-        <a href="unions.html">Unions & Pay Grades</a>
-        <a href="financial.html" class="active">Financial Context</a>
-        <a href="structure.html">2022 Structural Signals</a>
-        <a href="methods.html">Methods</a>
-        <a href="sources.html">Sources</a>
-      </nav>
     </div>
+    <div class="header-spacer"></div>
+    <nav class="site-nav" aria-label="Site sections">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" style="--dot:var(--tangerine)"><span class="dot" aria-hidden="true"></span>Home</a></li>
+          <li><a href="workforce.html" style="--dot:var(--yellow)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
+          <li><a href="classification.html" style="--dot:var(--orange)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
+          <li><a href="unions.html" style="--dot:var(--red)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
+          <li><a href="financial.html" style="--dot:var(--pink)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Costs</a></li>
+          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
+          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="methods.html" style="--dot:var(--blue)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
+          <li><a href="sources.html" style="--dot:#9aa6d6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
+          <li><a href="glossary.html" style="--dot:var(--lime)"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main class="container page-shell">
-    <section class="page-intro">
-      <p class="eyebrow">Section 5</p>
-      <h2>Adding cost perspective to workforce and compensation analysis</h2>
-      <p>
-        This section translates public workforce and pay information into a financial lens.
-        The emphasis is on labor-cost signals, salary distribution, staffing-related budget context,
-        and compensation pressure points that can be discussed realistically using public materials.
-      </p>
+  <main id="main" class="container page-shell">
+    <section class="paper stacked intro">
+      <p class="eyebrow">Part 4 &middot; Costs</p>
+      <h2>Where is payroll money concentrated, and what do empty jobs cost?</h2>
+      <p class="in-short"><b>In short:</b> We turn published pay data into a money view: how salaries are spread out, which departments and job groups account for the most pay, and what open jobs might mean for the budget.</p>
+      <div class="why">
+        <h3>Why this matters</h3>
+        <p>Where payroll money is concentrated affects how flexible the budget is. Empty jobs can save money in the short term but cost more later through overtime, delays or service problems.</p>
+      </div>
     </section>
-
-    <section class="kpi-grid">
-      <article class="kpi-card">
-        <span class="kpi-label">Published Salary Signal</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Illustrative summary derived from public compensation fields.</p>
+    <h2 class="section-title">What we're measuring</h2>
+    <p class="section-lead">These are the numbers this part will report.</p>
+    <section class="grid four">
+      <article class="paper measure">
+        <span class="label">Typical salary</span>
+        <p class="question">What does a typical City employee earn? (Shown as a <a class="term" href="glossary.html#median" data-tip="The middle value when numbers are lined up from smallest to largest. It is less thrown off by extreme values than an average.">median</a>.)</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">High-Cost Role Groups</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Role groups with relatively larger compensation concentration.</p>
+      <article class="paper measure">
+        <span class="label">Highest-cost job groups</span>
+        <p class="question">Which job groups account for the largest share of total pay?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Vacancy Cost Watch</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Illustrative staffing-gap signal with possible budget implications.</p>
+      <article class="paper measure">
+        <span class="label">Cost of empty jobs</span>
+        <p class="question">What budget effects might open seats have?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Labor Cost Context</span>
-        <strong class="kpi-value">Moderate</strong>
-        <p class="kpi-note">Use public budget and compensation records for directional interpretation.</p>
-      </article>
-    </section>
-
-    <section class="two-column">
-      <article class="content-card">
-        <h3>Salary Distribution</h3>
-        <p>
-          Use this section to summarize salary ranges, medians, or grouped distributions by department
-          or standardized role family. This provides a practical labor-cost view from the published employee dataset.
-        </p>
-        <div class="chart-box">Salary distribution chart placeholder</div>
-      </article>
-
-      <article class="content-card">
-        <h3>Department Cost Concentration</h3>
-        <p>
-          Use this section to identify departments or role groups with larger compensation concentration.
-          This can help frame budget sensitivity, workforce dependency, and financial planning questions.
-        </p>
-        <div class="chart-box">Department compensation chart placeholder</div>
+      <article class="paper measure">
+        <span class="label">Overall labor cost picture</span>
+        <p class="question">How much can public records tell us about labor costs overall?</p>
+        <span class="status read">Early read: Moderate</span>
       </article>
     </section>
-
-    <section class="two-column">
-      <article class="content-card">
-        <h3>Vacancy and Cost Pressure</h3>
-        <p>
-          Vacancies do not automatically reduce risk or cost. In some cases they may signal delayed hiring,
-          service disruption, overtime pressure, or deferred labor expense. Use this section to frame that tension carefully.
-        </p>
-        <div class="chart-box">Vacancy cost chart placeholder</div>
+    <section class="grid two">
+      <article class="paper">
+        <h3>How salaries are spread out</h3>
+        <p>This shows the range of salaries, the middle point and how pay is distributed by department or job group.</p>
+        <div class="chart-note"><strong>Chart coming: salary distribution</strong>How many employees fall into each pay range.</div>
       </article>
-
-      <article class="content-card">
-        <h3>Budget and Benefits Context</h3>
-        <p>
-          Use budget and financial documents as context for salaries, benefits, or personnel-related expenditures.
-          Keep this at the directional level unless your sources provide directly comparable categories.
-        </p>
-        <div class="chart-box">Budget context chart placeholder</div>
+      <article class="paper">
+        <h3>Where payroll money goes</h3>
+        <p>This shows which departments or job groups account for the largest share of total pay, which helps frame budget sensitivity.</p>
+        <div class="chart-note"><strong>Chart coming: share of total pay by department</strong>The departments that make up most of the payroll.</div>
+      </article>
+      <article class="paper">
+        <h3>Empty jobs and cost pressure</h3>
+        <p>Open seats don't simply save money. They can mean delayed hiring, service gaps or extra overtime. This section frames that trade-off carefully.</p>
+        <div class="chart-note"><strong>Chart coming: open jobs alongside related pay</strong>Which departments have both many open seats and high pay levels.</div>
+      </article>
+      <article class="paper">
+        <h3>Budget and benefits background</h3>
+        <p>City budget documents (<a class="term" href="glossary.html#appropriations" data-tip="The money the City Council formally approves for each department to spend in a budget year.">appropriations</a>) give background on salaries and personnel spending. We keep this at a general level unless sources allow a direct comparison.</p>
+        <div class="chart-note"><strong>Chart coming: personnel spending by department</strong>Budgeted personnel costs from public budget documents.</div>
       </article>
     </section>
-
-    <section class="content-card">
-      <h3>Direct Source Inputs Used Here</h3>
+    <section class="grid two">
+      <article class="paper">
+        <h3>Where the information comes from</h3>
+        <ul class="plain-list">
+          <li><b>Published salary or hourly pay</b></li>
+          <li><b>Department and job title</b> from the employee list</li>
+          <li><b>Open jobs</b> from the vacancy list</li>
+          <li><b>Public budget documents</b></li>
+          <li><b>Published pay plans and salary schedules</b></li>
+        </ul>
+      </article>
+      <article class="paper">
+        <h3>What we add or calculate</h3>
+        <ul class="plain-list">
+          <li><b>Salary band</b> each employee falls into <span class="tech">salary_band_group</span></li>
+          <li><b>Department share of total pay</b> <span class="tech">department_cost_concentration</span></li>
+          <li><b>High-cost job group</b> flag <span class="tech">high_cost_role_flag</span></li>
+          <li><b>Empty-job cost</b> watch flag <span class="tech">vacancy_cost_watch</span></li>
+          <li><b>Budget background note</b> <span class="tech">labor_cost_context_note</span></li>
+        </ul>
+      </article>
+    </section>
+    <section class="paper">
+      <h3>How to read this page</h3>
       <ul>
-        <li>Published salary or hourly compensation fields</li>
-        <li>Department and title information from workforce records</li>
-        <li>Vacancy data for staffing-gap context</li>
-        <li>Public budget or financial documents for labor-cost framing</li>
-        <li>Public pay-plan and salary-schedule materials where relevant</li>
+        <li>Pay is shown as published, and we note whether it is yearly salary or an hourly rate.</li>
+        <li>Direct pay figures are kept separate from broader budget interpretation.</li>
+        <li>We avoid claiming that one thing caused a cost when the public record only shows a general direction.</li>
       </ul>
     </section>
-
-    <section class="content-card">
-      <h3>Derived Fields Used Here</h3>
-      <ul>
-        <li><code>salary_band_group</code></li>
-        <li><code>department_cost_concentration</code></li>
-        <li><code>high_cost_role_flag</code></li>
-        <li><code>vacancy_cost_watch</code></li>
-        <li><code>labor_cost_context_note</code></li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Suggested Interpretation Standard</h3>
-      <ul>
-        <li>Use salary data as published, with clear documentation of whether values are annualized or hourly.</li>
-        <li>Separate direct pay fields from broader budget interpretations.</li>
-        <li>Use budget documents as contextual support, not as perfect row-level labor-cost detail.</li>
-        <li>Avoid claiming precise cost causality where the public record only supports directional analysis.</li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Why This Matters for Risk Analysis</h3>
-      <p>
-        Financial context turns a workforce project into a more complete risk project. Compensation distribution,
-        labor-cost concentration, vacancies, and staffing structure all affect budget flexibility,
-        operational resilience, and financial planning. Adding this layer makes the project more realistic
-        and closer to how public-sector risk questions are actually discussed.
-      </p>
-    </section>
-
-    <section class="content-card note-card">
-      <h3>Limitation</h3>
-      <p>
-        Financial observations on this page are based on public compensation and budget context.
-        They should be interpreted as analytical signals rather than as audited personnel-cost accounting.
-      </p>
+    <section class="paper keep-in-mind">
+      <h3>Keep in mind</h3>
+      <p>These are signals based on public pay and budget information. They are not an audited accounting of personnel costs.</p>
     </section>
   </main>
 
   <footer class="site-footer">
+    <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 • Financial Context</p>
+      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 
