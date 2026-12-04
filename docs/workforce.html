@@ -3,125 +3,130 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Workforce | Project10</title>
+  <title>Workforce | Chicago Workforce Risk &amp; Classification Analysis</title>
+  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
-  <header class="site-header compact-header">
-    <div class="container nav-wrap">
-      <div>
-        <p class="site-kicker">Project10</p>
-        <h1 class="site-title">Workforce</h1>
+<body class="tone-workforce">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
+    <div class="container header-inner">
+      <div class="title-paper">
+        <p class="site-kicker">Project10 &middot; Built from public records</p>
+        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
         <p class="site-subtitle">
-          Workforce composition, staffing distribution, and vacancy-related operational signals.
+          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
+          named and paid consistently, explained in plain language.
         </p>
       </div>
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="workforce.html" class="active">Workforce</a>
-        <a href="classification.html">Classification</a>
-        <a href="governance.html">Governance Context</a>
-        <a href="structure.html">2022 Structural Signals</a>
-        <a href="methods.html">Methods</a>
-        <a href="sources.html">Sources</a>
-      </nav>
     </div>
+    <div class="header-spacer"></div>
+    <nav class="site-nav" aria-label="Site sections">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" style="--dot:var(--tangerine)"><span class="dot" aria-hidden="true"></span>Home</a></li>
+          <li><a href="workforce.html" style="--dot:var(--yellow)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
+          <li><a href="classification.html" style="--dot:var(--orange)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
+          <li><a href="unions.html" style="--dot:var(--red)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
+          <li><a href="financial.html" style="--dot:var(--pink)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
+          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
+          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="methods.html" style="--dot:var(--blue)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
+          <li><a href="sources.html" style="--dot:#9aa6d6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
+          <li><a href="glossary.html" style="--dot:var(--lime)"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main class="container page-shell">
-    <section class="page-intro">
-      <p class="eyebrow">Section 1</p>
-      <h2>Public workforce records as a starting point for operational review</h2>
-      <p>
-        This section uses public employee and vacancy data to examine departmental distribution,
-        staffing concentration, and vacancy pressure. It focuses on descriptive structure first,
-        then applies a risk lens to identify where operational exposure may be more visible.
-      </p>
+  <main id="main" class="container page-shell">
+    <section class="paper stacked intro">
+      <p class="eyebrow">Part 1 &middot; Workforce</p>
+      <h2>Where do City employees work, and where are jobs sitting empty?</h2>
+      <p class="in-short"><b>In short:</b> We count how many people work in each City department and how many budgeted jobs are unfilled. Departments with lots of open seats, called <a class="term" href="glossary.html#vacancy" data-tip="A budgeted job that nobody currently holds. In other words, an open seat.">vacancies</a>, may be under strain.</p>
+      <div class="why">
+        <h3>Why this matters</h3>
+        <p>Empty jobs can mean slower services, more overtime for remaining staff, or trouble keeping work going when people leave. Knowing where staff are concentrated also shows which departments the City depends on most.</p>
+      </div>
     </section>
-
-    <section class="kpi-grid">
-      <article class="kpi-card">
-        <span class="kpi-label">Published Employee Count</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Reported from the employee dataset as published.</p>
+    <h2 class="section-title">What we're measuring</h2>
+    <p class="section-lead">These are the numbers this part will report. Some are still being calculated.</p>
+    <section class="grid four">
+      <article class="paper measure">
+        <span class="label">Total employees</span>
+        <p class="question">How many people are on the City's published employee list?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Departments Represented</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Distinct department values in the public workforce records.</p>
+      <article class="paper measure">
+        <span class="label">Number of departments</span>
+        <p class="question">How many different departments appear in the list?</p>
+        <span class="status">Analysis in progress</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Vacancy Pressure Signal</span>
-        <strong class="kpi-value">Moderate</strong>
-        <p class="kpi-note">Illustrative assessment based on published vacancy counts or ratios.</p>
+      <article class="paper measure">
+        <span class="label">Empty-job pressure</span>
+        <p class="question">Are open seats a small or large problem overall? (Our <a class="term" href="glossary.html#vacancy-pressure" data-tip="How heavily a department is affected by open seats, measured as a count and as a share of all its budgeted jobs.">vacancy pressure</a> measure.)</p>
+        <span class="status read">Early read: Moderate</span>
       </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Concentration Watch</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Use share of workforce in largest departments.</p>
-      </article>
-    </section>
-
-    <section class="two-column">
-      <article class="content-card">
-        <h3>Department Distribution</h3>
-        <p>
-          Add a chart or table showing employee counts by department. This is one of the clearest
-          direct outputs available from the public workforce dataset and provides useful context for later analysis.
-        </p>
-        <div class="chart-box">Department headcount chart placeholder</div>
-      </article>
-
-      <article class="content-card">
-        <h3>Vacancy Distribution</h3>
-        <p>
-          Add vacancy counts or vacancy ratios by department using the public vacancies dataset.
-          This can be used as an indicator of staffing pressure, but should not be treated as a full service-level model.
-        </p>
-        <div class="chart-box">Vacancy chart placeholder</div>
+      <article class="paper measure">
+        <span class="label">Biggest departments' share</span>
+        <p class="question">What share of all employees work in the largest few departments? (Their <a class="term" href="glossary.html#concentration" data-tip="How much of the total (people or pay) sits in just a few departments or job types.">concentration</a>.)</p>
+        <span class="status">Analysis in progress</span>
       </article>
     </section>
-
-    <section class="content-card">
-      <h3>Direct Source Fields Used Here</h3>
+    <section class="grid two">
+      <article class="paper">
+        <h3>Employees by department</h3>
+        <p>This is the most direct thing the public data can show: a simple count of people in each department. It gives context for everything else on the site.</p>
+        <div class="chart-note"><strong>Chart coming: employees in each department</strong>A bar chart ranking departments from largest to smallest.</div>
+      </article>
+      <article class="paper">
+        <h3>Empty jobs by department</h3>
+        <p>Using the City's list of open positions, we show how many seats are empty in each department, both as a number and as a percentage of the department's jobs.</p>
+        <div class="chart-note"><strong>Chart coming: open jobs in each department</strong>Counts and percentages side by side, so large departments aren't unfairly flagged.</div>
+      </article>
+    </section>
+    <section class="grid two">
+      <article class="paper">
+        <h3>Where the information comes from</h3>
+        <ul class="plain-list">
+          <li><b>Department name</b> for each employee <span class="tech">department</span></li>
+          <li><b>Job title</b> as published <span class="tech">position_title_raw</span></li>
+          <li><b>Salary or hourly pay</b> as published <span class="tech">salary_or_hourly_rate</span></li>
+          <li><b>Number of open jobs</b> from the vacancy list <span class="tech">vacancy_count</span></li>
+        </ul>
+      </article>
+      <article class="paper">
+        <h3>What we add or calculate</h3>
+        <ul class="plain-list">
+          <li><b>Share of staff in the biggest departments</b> <span class="tech">department_concentration_ratio</span></li>
+          <li><b>Empty-job warning flag</b> for departments with unusually many open seats <span class="tech">vacancy_pressure_flag</span></li>
+          <li><b>Watch list</b> of departments to keep an eye on <span class="tech">operational_watchlist</span></li>
+        </ul>
+      </article>
+    </section>
+    <section class="paper">
+      <h3>How to read this page</h3>
       <ul>
-        <li>Department name</li>
-        <li>Position title</li>
-        <li>Published salary or hourly rate fields</li>
-        <li>Vacancy counts or staffing-gap records where available</li>
+        <li>A big department is not automatically a risky one, but the City depends on it heavily.</li>
+        <li>Many empty jobs can point to hiring delays, staff burnout or difficulty keeping services running.</li>
+        <li>We look at both counts and percentages so large departments aren't flagged just for being large.</li>
       </ul>
     </section>
-
-    <section class="content-card">
-      <h3>Derived Indicators Used Here</h3>
-      <ul>
-        <li>Department concentration ratio</li>
-        <li>Vacancy pressure flag</li>
-        <li>Operational watchlist grouping</li>
-      </ul>
-    </section>
-
-    <section class="content-card">
-      <h3>Interpretation Notes</h3>
-      <ul>
-        <li>Large departments are not automatically high risk, but they may carry higher operational dependency.</li>
-        <li>Vacancy concentration can indicate staffing strain, hiring lag, or continuity pressure.</li>
-        <li>Use both counts and ratios to avoid overstating risk in high-headcount departments.</li>
-      </ul>
-    </section>
-
-    <section class="content-card note-card">
-      <h3>Limitation</h3>
-      <p>
-        Workforce counts on this page reflect published public records and do not capture internal management structure,
-        informal reporting lines, or full operational complexity.
-      </p>
+    <section class="paper keep-in-mind">
+      <h3>Keep in mind</h3>
+      <p>These numbers reflect the City's published lists. They don't show management layers, informal reporting lines or how busy each team really is.</p>
     </section>
   </main>
 
   <footer class="site-footer">
+    <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 • Workforce</p>
+      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 
