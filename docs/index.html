@@ -3,125 +3,157 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chicago Workforce Risk & Classification Analysis</title>
+  <title>Chicago Workforce Risk &amp; Classification Analysis</title>
+  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body>
+<body class="tone-home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <div>
-        <p class="site-kicker">Project10</p>
-        <h1 class="site-title">Chicago Workforce Risk & Classification Analysis</h1>
+    <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
+    <div class="container header-inner">
+      <div class="title-paper">
+        <p class="site-kicker">Project10 &middot; Built from public records</p>
+        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
         <p class="site-subtitle">
-          An illustrative public-sector risk analysis using publicly available City of Chicago
-          workforce, vacancy, classification, governance, and budget materials.
+          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
+          named and paid consistently, explained in plain language.
         </p>
       </div>
-      <nav class="site-nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="workforce.html">Workforce</a>
-        <a href="classification.html">Classification</a>
-        <a href="governance.html">Governance Context</a>
-        <a href="structure.html">2022 Structural Signals</a>
-        <a href="methods.html">Methods</a>
-        <a href="sources.html">Sources</a>
-      </nav>
     </div>
+    <div class="header-spacer"></div>
+    <nav class="site-nav" aria-label="Site sections">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" style="--dot:var(--tangerine)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Home</a></li>
+          <li><a href="workforce.html" style="--dot:var(--yellow)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
+          <li><a href="classification.html" style="--dot:var(--orange)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
+          <li><a href="unions.html" style="--dot:var(--red)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
+          <li><a href="financial.html" style="--dot:var(--pink)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
+          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
+          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="methods.html" style="--dot:var(--blue)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
+          <li><a href="sources.html" style="--dot:#9aa6d6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
+          <li><a href="glossary.html" style="--dot:var(--lime)"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main class="container page-shell">
-    <section class="hero-card">
-      <div class="hero-copy">
-        <p class="eyebrow">Executive Summary</p>
-        <h2>Using public administrative records to build a realistic workforce risk lens</h2>
-        <p>
-          This project uses publicly available data and documentation to examine workforce
-          composition, title consistency, compensation patterns, governance context, and
-          2022 structural change signals. The goal is not to reproduce internal city systems,
-          but to show how imperfect public records can still support thoughtful, well-documented analysis.
-        </p>
+  <main id="main" class="container page-shell">
+    <section class="paper stacked intro">
+      <p class="eyebrow">Start here</p>
+      <h2>Can public records show where Chicago's workforce needs a closer look?</h2>
+      <p class="in-short"><b>In short:</b> The City of Chicago publishes lists of its employees, their job titles and pay, and
+        its unfilled jobs. This project uses only that <a class="term" href="glossary.html#public-data" data-tip="Information the City publishes for anyone to download, for example on the Chicago Data Portal.">public data</a>, plus budget and policy documents,
+        to look for <strong>warning signs</strong>: departments with many empty jobs, the same job going by many different names,
+        or pay that doesn't line up for similar work.</p>
+      <div class="why">
+        <h3>Why this matters</h3>
+        <p>When jobs sit empty or are labeled inconsistently, it can be harder to deliver services, plan budgets and treat
+          employees fairly. Spotting these patterns early helps leaders know where to ask questions.</p>
       </div>
     </section>
 
-    <section class="kpi-grid">
-      <article class="kpi-card">
-        <span class="kpi-label">Illustrative Risk Index</span>
-        <strong class="kpi-value">Placeholder</strong>
-        <p class="kpi-note">Portfolio metric combining classification, vacancy, and structural signals.</p>
-      </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Primary Review Area</span>
-        <strong class="kpi-value">Title consistency</strong>
-        <p class="kpi-note">A practical starting point for classification and governance review.</p>
-      </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Governance Focus</span>
-        <strong class="kpi-value">Role-status clarity</strong>
-        <p class="kpi-note">Mapped through public hiring and governance materials where feasible.</p>
-      </article>
-      <article class="kpi-card">
-        <span class="kpi-label">Structural Theme</span>
-        <strong class="kpi-value">Expansion signals</strong>
-        <p class="kpi-note">Interpreted from 2022 public budget and program context.</p>
-      </article>
-    </section>
-
-    <section class="two-column">
-      <article class="content-card">
-        <h3>Project Scope</h3>
+    <section class="grid two">
+      <article class="paper">
+        <h3>What this project is</h3>
         <ul>
-          <li>Assess workforce composition using public employee and vacancy records.</li>
-          <li>Standardize titles and evaluate classification consistency.</li>
-          <li>Use governance materials as context for role-status interpretation.</li>
-          <li>Use 2022 budget and related materials as structural evidence, not a complete org chart.</li>
+          <li>A careful, step-by-step look at public City records.</li>
+          <li>A way to flag areas worth reviewing, with every assumption written down.</li>
+          <li>A demonstration of how a risk analyst can work with imperfect, real-world data.</li>
         </ul>
       </article>
-
-      <article class="content-card">
-        <h3>Interpretation Standard</h3>
+      <article class="paper">
+        <h3>What this project is not</h3>
         <ul>
-          <li>Direct dataset fields are reported as published.</li>
-          <li>Standardized role groups are derived and documented.</li>
-          <li>Governance and structural indicators are treated as analytical signals.</li>
-          <li>Where public information is incomplete, uncertainty is stated explicitly.</li>
+          <li>Not based on private or internal City systems or org charts.</li>
+          <li>Not an official City rating, audit or legal finding.</li>
+          <li>Not a judgment about any individual employee.</li>
         </ul>
       </article>
     </section>
 
-    <section class="content-card">
-      <h3>What This Site Covers</h3>
-      <ul>
-        <li><a href="workforce.html">Workforce</a> — employee distribution, vacancy pressure, and concentration patterns</li>
-        <li><a href="classification.html">Classification</a> — title normalization and compensation comparison logic</li>
-        <li><a href="governance.html">Governance Context</a> — public governance materials and role-status interpretation</li>
-        <li><a href="structure.html">2022 Structural Signals</a> — public-health, funding, and digital transformation indicators</li>
-        <li><a href="methods.html">Methods</a> — assumptions, derived fields, and limitations</li>
-        <li><a href="sources.html">Sources</a> — public source inventory and documentation notes</li>
+    <h2 class="section-title">The six questions this site explores</h2>
+    <p class="section-lead">Each part of the site answers one plain question. Pick any one to start, or read them in order.</p>
+    <section class="grid three">
+      <a class="paper topic tone-workforce" href="workforce.html">
+        <span class="num">Part 1</span>
+        <h3>Workforce</h3>
+        <p>Where do City employees work, and where are budgeted jobs sitting empty?</p>
+        <span class="go">Read this part &rarr;</span>
+      </a>
+      <a class="paper topic tone-classification" href="classification.html">
+        <span class="num">Part 2</span>
+        <h3>Job titles</h3>
+        <p>Is the same kind of job called the same thing, and paid in a similar way, across the City?</p>
+        <span class="go">Read this part &rarr;</span>
+      </a>
+      <a class="paper topic tone-unions" href="unions.html">
+        <span class="num">Part 3</span>
+        <h3>Pay &amp; unions</h3>
+        <p>How do union contracts and official pay tables shape what people earn?</p>
+        <span class="go">Read this part &rarr;</span>
+      </a>
+      <a class="paper topic tone-financial" href="financial.html">
+        <span class="num">Part 4</span>
+        <h3>Costs</h3>
+        <p>Where is payroll money concentrated, and what do empty jobs mean for the budget?</p>
+        <span class="go">Read this part &rarr;</span>
+      </a>
+      <a class="paper topic tone-governance" href="governance.html">
+        <span class="num">Part 5</span>
+        <h3>Rules &amp; oversight</h3>
+        <p>Are jobs clearly defined under the City's hiring rules, and is that well documented?</p>
+        <span class="go">Read this part &rarr;</span>
+      </a>
+      <a class="paper topic tone-structure" href="structure.html">
+        <span class="num">Part 6</span>
+        <h3>2022 changes</h3>
+        <p>What do 2022 budgets suggest about growth in public health and technology jobs?</p>
+        <span class="go">Read this part &rarr;</span>
+      </a>
+    </section>
+
+    <section class="paper">
+      <h3>How to read the findings</h3>
+      <p>Not every finding is equally certain. Each one is labeled with how sure we can be:</p>
+      <ul class="plain-list">
+        <li><span class="badge fact">Fact</span> Taken straight from the City's published data, unchanged.</li>
+        <li><span class="badge reasoned">Reasoned</span> Based on clear, written-down rules, such as grouping similar job titles together.</li>
+        <li><span class="badge early">Early read</span> An informed estimate drawn from budgets and reports. Useful as a clue, not as proof.</li>
       </ul>
     </section>
 
-    <section class="content-card">
-      <h3>Project Framing</h3>
-      <p>
-        This project is intentionally realistic in scope. It does not claim access to internal
-        organizational charts, confidential classification systems, or official city risk ratings.
-        Instead, it demonstrates how a risk analyst can organize public workforce records and
-        reference documents into a transparent, defensible analytical model.
-      </p>
+    <section class="paper">
+      <h3>The overall "warning light" score</h3>
+      <p>The project combines four kinds of warning signs into one simple <a class="term" href="glossary.html#risk-index" data-tip="A simple combined score that adds up several warning signs. On this site it is illustrative, not an official City rating.">risk index</a>. A higher score means
+        "worth a closer look", not "something is wrong".</p>
+      <div class="formula" aria-label="Risk index equals job title consistency plus empty jobs plus pay differences plus 2022 changes">
+        <span class="f1">Job title consistency</span><span class="plus">+</span>
+        <span class="f2">Empty jobs</span><span class="plus">+</span>
+        <span class="f3">Pay differences</span><span class="plus">+</span>
+        <span class="f4">2022 changes</span><span class="plus">=</span>
+        <span class="total">Warning light score</span>
+      </div>
+      <p><span class="status">Analysis in progress</span> The score will appear here once the underlying numbers are finished.
+        See <a href="methods.html">How it was done</a> for details.</p>
     </section>
 
-    <section class="content-card note-card">
-      <h3>Important Note</h3>
-      <p>
-        Structural findings on this site should be read as <strong>public structural signals</strong>,
-        not as a complete representation of internal organizational design or formal legal conclusions.
-      </p>
+    <section class="paper keep-in-mind">
+      <h3>Keep in mind</h3>
+      <p>Findings on this site are <strong>signals</strong>, meaning clues worth following up. They do not describe the City's full internal structure and are not legal conclusions.</p>
     </section>
   </main>
 
   <footer class="site-footer">
+    <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 • GitHub Pages portfolio site</p>
+      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 
