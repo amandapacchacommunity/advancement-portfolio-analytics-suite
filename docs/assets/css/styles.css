@@ -1,7 +1,8 @@
 /* ------------------------------------------------------------------
    Chicago Workforce Risk & Classification Analysis
-   Visual theme: layered cut paper. Soft cream at the top, flowing
-   through yellow, orange, red, pink and blue into deep navy.
+   Visual theme: layered cut paper in a hydrangea palette. Creamy white
+   petals at the top, a touch of pale yellow-green, then powder blue
+   and sky blue deepening to dark blue.
    ------------------------------------------------------------------ */
 
 * {
@@ -10,53 +11,54 @@
 
 :root {
   /* Paper strata palette (top to bottom) */
-  --cream-1: #fbf8f0;
-  --cream-2: #f3ede0;
-  --sand: #e9e0cc;
-  --butter: #f6e3a1;
-  --yellow: #f2c919;
-  --lime: #b8c94a;
-  --orange: #f28c1e;
-  --tangerine: #e9602c;
-  --red: #d42a3c;
-  --pink: #e86f9a;
-  --orchid: #b462a6;
-  --sky: #7db2df;
-  --blue: #3f66b0;
-  --indigo: #2a3a78;
-  --navy: #1a2350;
-  --ink: #0f1530;
+  --cream-1: #fdfbf3;
+  --cream-2: #f4f0e2;
+  --ivory: #ece6cf;
+  --butter: #efe6bd;
+  --leaf: #dfe3a6;
+  --sage: #c4d7b8;
+  --mist: #d9e8ef;
+  --powder: #bcd8e8;
+  --hydrangea: #9fc5dc;
+  --sky: #84b0c5;
+  --cornflower: #6d9fc0;
+  --steel: #4f87ab;
+  --ocean: #3a7095;
+  --deep: #2a5878;
+  --navy: #1d4260;
+  --ink: #142f45;
 
   /* Page surfaces */
-  --page: #f7f3ea;
-  --paper: #fffdf8;
-  --text: #1d2238;
-  --muted: #4d5268;
-  --line: #e6dfcf;
+  --page: #f5f7f3;
+  --paper: #fffef9;
+  --text: #17293a;
+  --muted: #45596a;
+  --line: #dde5e3;
 
-  /* Section tone (overridden per page) */
-  --tone: var(--orange);
-  --tone-soft: #fde9d3;
+  /* Section tone (overridden per page). Tones are dark enough for text. */
+  --tone: var(--ocean);
+  --tone-soft: #e2eef5;
+  --band: var(--hydrangea);
 
   --paper-shadow:
     0 1px 0 rgba(255, 255, 255, 0.9) inset,
-    0 1px 2px rgba(40, 30, 10, 0.06),
-    0 6px 14px rgba(40, 30, 10, 0.07),
-    0 18px 36px -12px rgba(40, 30, 10, 0.16);
+    0 1px 2px rgba(20, 47, 69, 0.06),
+    0 6px 14px rgba(20, 47, 69, 0.07),
+    0 18px 36px -12px rgba(20, 47, 69, 0.16);
   --radius: 22px;
 }
 
 /* Section tones */
-.tone-home { --tone: var(--tangerine); --tone-soft: #fde4d6; }
-.tone-workforce { --tone: #c99a00; --tone-soft: #fcf1c6; }
-.tone-classification { --tone: var(--orange); --tone-soft: #fde6cc; }
-.tone-unions { --tone: var(--red); --tone-soft: #fadbdf; }
-.tone-financial { --tone: #c94c7c; --tone-soft: #fbe0ea; }
-.tone-governance { --tone: var(--orchid); --tone-soft: #f2e0ef; }
-.tone-structure { --tone: var(--blue); --tone-soft: #dde8f6; }
-.tone-methods { --tone: var(--indigo); --tone-soft: #e0e4f2; }
-.tone-sources { --tone: var(--navy); --tone-soft: #dfe2ee; }
-.tone-glossary { --tone: #6b8f1f; --tone-soft: #ecf2d6; }
+.tone-home { --tone: #2f6f96; --tone-soft: #e0edf5; --band: #9fc5dc; }
+.tone-workforce { --tone: #5f6f12; --tone-soft: #f1f2d6; --band: #dfe3a6; }
+.tone-classification { --tone: #3c7258; --tone-soft: #e3efe4; --band: #c4d7b8; }
+.tone-unions { --tone: #2b6e92; --tone-soft: #dceaf3; --band: #bcd8e8; }
+.tone-financial { --tone: #3f6aa0; --tone-soft: #e1e9f5; --band: #9fc5dc; }
+.tone-governance { --tone: #4b6f7f; --tone-soft: #e2ecef; --band: #84b0c5; }
+.tone-structure { --tone: #245f86; --tone-soft: #d8e8f2; --band: #6d9fc0; }
+.tone-methods { --tone: #2f5272; --tone-soft: #dfe7ef; --band: #4f87ab; }
+.tone-sources { --tone: var(--navy); --tone-soft: #dce5ec; --band: #3a7095; }
+.tone-glossary { --tone: #56701a; --tone-soft: #eef2da; --band: #dfe3a6; }
 
 html {
   scroll-behavior: smooth;
@@ -67,7 +69,7 @@ body {
   font-family: "Nunito", "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
   font-size: 1.05rem;
   background:
-    radial-gradient(1200px 400px at 85% -10%, rgba(242, 201, 25, 0.08), transparent 70%),
+    radial-gradient(1200px 400px at 85% -10%, rgba(132, 176, 197, 0.14), transparent 70%),
     var(--page);
   color: var(--text);
   line-height: 1.65;
@@ -80,16 +82,16 @@ h1, h2, h3 {
 }
 
 a {
-  color: var(--indigo);
+  color: var(--ocean);
   text-underline-offset: 3px;
 }
 
 a:hover {
-  color: var(--tangerine);
+  color: var(--ocean);
 }
 
 :focus-visible {
-  outline: 3px solid var(--blue);
+  outline: 3px solid var(--steel);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -118,7 +120,7 @@ a:hover {
 
 .site-header {
   position: relative;
-  background: linear-gradient(180deg, #dedcd6 0%, #e9e6df 60%);
+  background: linear-gradient(180deg, #8dbbd6 0%, #b3d3e6 45%, #d6e7f0 100%);
   overflow: hidden;
   isolation: isolate;
 }
@@ -138,7 +140,7 @@ a:hover {
 
 .title-paper {
   max-width: 640px;
-  background: rgba(255, 253, 248, 0.92);
+  background: rgba(255, 254, 249, 0.9);
   border-radius: var(--radius);
   padding: 1.4rem 1.6rem 1.5rem;
   box-shadow: var(--paper-shadow);
@@ -147,7 +149,7 @@ a:hover {
 
 .site-kicker {
   margin: 0 0 0.35rem;
-  color: var(--tangerine);
+  color: var(--ocean);
   font-weight: 800;
   font-size: 0.78rem;
   text-transform: uppercase;
@@ -192,7 +194,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  color: #e6e9f5;
+  color: #e7f0f6;
   text-decoration: none;
   padding: 0.42rem 0.85rem;
   border-radius: 999px;
@@ -242,7 +244,7 @@ a:hover {
   border-radius: var(--radius);
   background: var(--tone-soft);
   z-index: -1;
-  box-shadow: 0 6px 16px rgba(40, 30, 10, 0.08);
+  box-shadow: 0 6px 16px rgba(20, 47, 69, 0.08);
 }
 
 .paper h3 {
@@ -267,7 +269,7 @@ a:hover {
 
 .intro {
   position: relative;
-  border-top: 8px solid var(--tone);
+  border-top: 8px solid var(--band);
   padding: 1.8rem 1.9rem;
 }
 
@@ -373,8 +375,8 @@ a:hover {
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 800;
-  background: #efe9dc;
-  color: #5b5444;
+  background: #edf1ee;
+  color: #45596a;
 }
 
 .status::before {
@@ -436,7 +438,7 @@ a:hover {
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   font-size: 0.78rem;
   background: var(--cream-2);
-  color: #6a6352;
+  color: #4f6270;
   padding: 0.05rem 0.4rem;
   border-radius: 6px;
 }
@@ -451,8 +453,8 @@ code {
 
 /* Keep in mind */
 .keep-in-mind {
-  background: linear-gradient(180deg, #fff8e2, #fff3d1);
-  border-left: 6px solid var(--yellow);
+  background: linear-gradient(180deg, #fbf9ea, #f5f3da);
+  border-left: 6px solid #b9c46a;
 }
 
 /* Topic cards on home page */
@@ -473,16 +475,16 @@ code {
   right: 0;
   top: 0;
   height: 10px;
-  background: var(--tone);
+  background: var(--band);
 }
 
 .topic:hover {
   transform: translateY(-3px);
   color: inherit;
   box-shadow:
-    0 1px 2px rgba(40, 30, 10, 0.06),
-    0 12px 24px rgba(40, 30, 10, 0.1),
-    0 28px 48px -16px rgba(40, 30, 10, 0.22);
+    0 1px 2px rgba(20, 47, 69, 0.06),
+    0 12px 24px rgba(20, 47, 69, 0.1),
+    0 28px 48px -16px rgba(20, 47, 69, 0.22);
 }
 
 .topic .num {
@@ -520,8 +522,8 @@ code {
 }
 
 .badge.fact { background: #dcefd8; color: #23552a; }
-.badge.reasoned { background: #fde6cc; color: #7a3d06; }
-.badge.early { background: #e3e2f3; color: #34306e; }
+.badge.reasoned { background: #f1f2d6; color: #4e5a10; }
+.badge.early { background: #dceaf3; color: #1f4d6b; }
 
 /* Risk formula */
 .formula {
@@ -537,7 +539,7 @@ code {
   border-radius: 12px;
   font-weight: 700;
   font-size: 0.93rem;
-  box-shadow: 0 2px 6px rgba(40, 30, 10, 0.1);
+  box-shadow: 0 2px 6px rgba(20, 47, 69, 0.1);
 }
 
 .formula .plus {
@@ -547,9 +549,9 @@ code {
 }
 
 .formula .f1 { background: var(--butter); }
-.formula .f2 { background: #fcd3ad; }
-.formula .f3 { background: #f7c6d6; }
-.formula .f4 { background: #cfe0f3; }
+.formula .f2 { background: var(--leaf); }
+.formula .f3 { background: var(--powder); }
+.formula .f4 { background: var(--hydrangea); }
 .formula .total { background: var(--ink); color: #fff; }
 
 /* Glossary terms with pop-up definitions */
@@ -576,7 +578,7 @@ code {
   line-height: 1.45;
   padding: 0.6rem 0.8rem;
   border-radius: 12px;
-  box-shadow: 0 10px 24px rgba(15, 21, 48, 0.3);
+  box-shadow: 0 10px 24px rgba(20, 47, 69, 0.3);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.15s ease, transform 0.15s ease;
@@ -616,7 +618,7 @@ code {
 .site-footer {
   position: relative;
   margin-top: 2rem;
-  color: #d9dcec;
+  color: #d8e6ef;
   background: var(--ink);
 }
 
