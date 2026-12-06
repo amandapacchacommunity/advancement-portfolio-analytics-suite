@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How it was done | Chicago Workforce Risk &amp; Classification Analysis</title>
-  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <title>How it was done | How a City Workforce Changes Over Time: Chicago</title>
+  <meta name="description" content="An observational, plain-language look at how the City of Chicago's municipal workforce is organized and how it changes over time, using only public records: where jobs sit, how roles are named and paid, and how staffing shifts from year to year." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
@@ -16,11 +16,10 @@
     <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
     <div class="container header-inner">
       <div class="title-paper">
-        <p class="site-kicker">Project10 &middot; Built from public records</p>
-        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
+        <p class="site-kicker">A public-records study &middot; Municipal workforce change</p>
+        <h1 class="site-title"><a href="index.html">How a City Workforce Changes Over Time: Chicago</a></h1>
         <p class="site-subtitle">
-          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
-          named and paid consistently, explained in plain language.
+          How a large city's workforce is organized, how its roles are named and paid, and how it shifts from year to year, described from public records in plain language.
         </p>
       </div>
     </div>
@@ -32,9 +31,9 @@
           <li><a href="workforce.html" style="--dot:var(--yellow)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
           <li><a href="classification.html" style="--dot:var(--orange)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
           <li><a href="unions.html" style="--dot:var(--red)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
-          <li><a href="financial.html" style="--dot:var(--pink)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
-          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
-          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="financial.html" style="--dot:var(--pink)"><span class="dot" aria-hidden="true"></span>Payroll</a></li>
+          <li><a href="governance.html" style="--dot:var(--orchid)"><span class="dot" aria-hidden="true"></span>Hiring rules</a></li>
+          <li><a href="structure.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Shifts over time</a></li>
           <li><a href="methods.html" style="--dot:var(--blue)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
           <li><a href="sources.html" style="--dot:#9aa6d6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
           <li><a href="glossary.html" style="--dot:var(--lime)"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
@@ -60,8 +59,8 @@
           <li><strong>Collect</strong> public employee, vacancy, job classification, hiring-rule and budget information.</li>
           <li><strong>Clean</strong> department names and job titles so the same thing is always written the same way.</li>
           <li><strong>Group</strong> similar job titles into job groups using a written lookup table.</li>
-          <li><strong>Tag</strong> jobs and departments with flags for hiring rules and 2022 changes.</li>
-          <li><strong>Summarize</strong> the results with simple numbers and the warning-light score.</li>
+          <li><strong>Tag</strong> jobs and departments by hiring-rule category and by year, including roles added around 2020–2022.</li>
+          <li><strong>Summarize</strong> the results with simple year-by-year numbers and charts.</li>
         </ol>
       </article>
       <article class="paper">
@@ -69,7 +68,7 @@
         <ul>
           <li>Information taken straight from the City is reported exactly as published.</li>
           <li>Cleaned titles and job groups follow written rules that anyone can review.</li>
-          <li>Hiring-rule and 2022 flags are treated as clues, not official decisions.</li>
+          <li>Hiring-rule and year tags are treated as descriptions, not official decisions.</li>
           <li>When public information is incomplete, we say so instead of filling the gap with guesses.</li>
         </ul>
       </article>
@@ -85,16 +84,15 @@
     </section>
 
     <section class="paper">
-      <h3>The warning-light score</h3>
-      <p>The <a class="term" href="glossary.html#risk-index" data-tip="A simple combined score that adds up several warning signs. On this site it is illustrative, not an official City rating.">risk index</a> adds four signals together:</p>
-      <div class="formula" aria-label="Risk index equals job title consistency plus empty jobs plus pay differences plus 2022 changes">
-        <span class="f1">Job title consistency</span><span class="plus">+</span>
-        <span class="f2">Empty jobs</span><span class="plus">+</span>
-        <span class="f3">Pay differences</span><span class="plus">+</span>
-        <span class="f4">2022 changes</span><span class="plus">=</span>
-        <span class="total">Warning light score</span>
+      <h3>What we follow over time</h3>
+      <p>The study reports four descriptive measures, each on its own and year by year. They are not combined into a score or used to rank departments:</p>
+      <div class="formula" aria-label="Measures followed over time: headcount by department, open-position share, variety of job titles, and new kinds of roles">
+        <span class="f1">Headcount by department</span><span class="plus">&middot;</span>
+        <span class="f2">Open-position share</span><span class="plus">&middot;</span>
+        <span class="f3">Variety of job titles</span><span class="plus">&middot;</span>
+        <span class="f4">New kinds of roles</span>
       </div>
-      <p>It's a portfolio model that organizes public information in a consistent way. It is not an official City risk rating.</p>
+      <p>It's a portfolio study that organizes public information in a consistent way. It is not an evaluation of the City or any department.</p>
     </section>
 
     <section class="grid two">
@@ -114,10 +112,10 @@
           <li><b>Cleaned-up job title</b> <span class="tech">position_title_standardized</span></li>
           <li><b>Job group</b> <span class="tech">classification_group</span></li>
           <li><b>Match confidence</b> <span class="tech">mapping_confidence</span></li>
-          <li><b>Hiring-rule relevance</b> <span class="tech">governance_relevance_flag</span></li>
-          <li><b>2022 restructuring</b> <span class="tech">restructuring_2022_flag</span></li>
-          <li><b>Public health / epidemiology</b> <span class="tech">epidemiology_flag</span></li>
-          <li><b>Technology / modernization</b> <span class="tech">digital_transformation_flag</span></li>
+          <li><b>Hiring-rule category</b> <span class="tech">hiring_rule_category</span></li>
+          <li><b>Reorganization noted (2022)</b> <span class="tech">reorganization_2022</span></li>
+          <li><b>Public health / epidemiology</b> <span class="tech">public_health_role</span></li>
+          <li><b>Technology / modernization</b> <span class="tech">technology_role</span></li>
         </ul>
       </article>
     </section>
@@ -138,7 +136,7 @@
   <footer class="site-footer">
     <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p>An independent portfolio study by Amanda Paccha, built only from public City of Chicago information. It describes patterns; it does not evaluate the City, its departments or its employees.</p>
       <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
