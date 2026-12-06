@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Workforce | Chicago Workforce Risk &amp; Classification Analysis</title>
-  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <title>Workforce | How a City Workforce Changes Over Time: Chicago</title>
+  <meta name="description" content="An observational, plain-language look at how the City of Chicago's municipal workforce is organized and how it changes over time, using only public records: where jobs sit, how roles are named and paid, and how staffing shifts from year to year." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
@@ -16,11 +16,10 @@
     <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
     <div class="container header-inner">
       <div class="title-paper">
-        <p class="site-kicker">Project10 &middot; Built from public records</p>
-        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
+        <p class="site-kicker">A public-records study &middot; Municipal workforce change</p>
+        <h1 class="site-title"><a href="index.html">How a City Workforce Changes Over Time: Chicago</a></h1>
         <p class="site-subtitle">
-          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
-          named and paid consistently, explained in plain language.
+          How a large city's workforce is organized, how its roles are named and paid, and how it shifts from year to year, described from public records in plain language.
         </p>
       </div>
     </div>
@@ -32,9 +31,9 @@
           <li><a href="workforce.html" style="--dot:var(--leaf)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
           <li><a href="classification.html" style="--dot:var(--sage)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
           <li><a href="unions.html" style="--dot:var(--powder)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
-          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
-          <li><a href="governance.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
-          <li><a href="structure.html" style="--dot:var(--cornflower)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Payroll</a></li>
+          <li><a href="governance.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Hiring rules</a></li>
+          <li><a href="structure.html" style="--dot:var(--cornflower)"><span class="dot" aria-hidden="true"></span>Shifts over time</a></li>
           <li><a href="methods.html" style="--dot:var(--steel)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
           <li><a href="sources.html" style="--dot:#cfdde6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
           <li><a href="glossary.html" style="--dot:#e9edb0"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
@@ -46,11 +45,11 @@
   <main id="main" class="container page-shell">
     <section class="paper stacked intro">
       <p class="eyebrow">Part 1 &middot; Workforce</p>
-      <h2>Where do City employees work, and where are jobs sitting empty?</h2>
-      <p class="in-short"><b>In short:</b> We count how many people work in each City department and how many budgeted jobs are unfilled. Departments with lots of open seats, called <a class="term" href="glossary.html#vacancy" data-tip="A budgeted job that nobody currently holds. In other words, an open seat.">vacancies</a>, may be under strain.</p>
+      <h2>Where do City employees work, and how does staffing change over time?</h2>
+      <p class="in-short"><b>In short:</b> We count how many people work in each City department, how many budgeted positions are open (called <a class="term" href="glossary.html#vacancy" data-tip="A budgeted position that nobody currently holds, such as a new role or one left by a retirement.">vacancies</a>), and how both change from year to year.</p>
       <div class="why">
         <h3>Why this matters</h3>
-        <p>Empty jobs can mean slower services, more overtime for remaining staff, or trouble keeping work going when people leave. Knowing where staff are concentrated also shows which departments the City depends on most.</p>
+        <p>Every large employer has open positions as people retire, move on and new roles are created. Seeing how staff are spread across departments, and how that changes from year to year, shows how the City has organized its work over time.</p>
       </div>
     </section>
     <h2 class="section-title">What we're measuring</h2>
@@ -69,9 +68,9 @@
         <span class="badge fact">Fact</span>
       </article>
       <article class="paper measure">
-        <span class="label">Empty-job pressure</span>
-        <p class="question">Are open seats a small or large problem overall? (Our <a class="term" href="glossary.html#vacancy-pressure" data-tip="How heavily a department is affected by open seats, measured as a count and as a share of all its budgeted jobs.">vacancy pressure</a> measure.)</p>
-        <strong class="value">About 11% of seats open</strong>
+        <span class="label">Open-position share</span>
+        <p class="question">What share of budgeted positions are open at a point in time? (Our <a class="term" href="glossary.html#vacancy-pressure" data-tip="The share of a department's budgeted positions that are open at a given time, shown as a count and a percentage.">vacancy pressure</a> measure.)</p>
+        <strong class="value">About 11% open (Nov 2026)</strong>
         <span class="badge reasoned">Reasoned</span>
       </article>
       <article class="paper measure">
@@ -105,29 +104,29 @@
 </figure>
       </article>
       <article class="paper">
-        <h3>Empty jobs by department</h3>
-        <p>Using the City's list of open positions, we show how many seats are empty in each department, both as a number and as a percentage of the department's jobs.</p>
+        <h3>Open positions by department</h3>
+        <p>Using the City's list of open positions, we show how many positions are open in each department, both as a number and as a percentage of the department's jobs, and how that compares across years.</p>
         <figure class="chart">
-  <figcaption><strong>Share of seats that are empty, by department</strong><span>Departments with at least 200 people or seats. Bar length shows the estimated share of seats that are open.</span></figcaption>
+  <figcaption><strong>Share of positions that are open, by department</strong><span>Departments with at least 200 people or positions. Bar length shows the estimated share of positions that are open.</span></figcaption>
   <div class="bars" role="list">
-    <div class="bar-row" role="listitem" title="Public Health: 163 open seats vs 583 current employees, so about 22% of seats are empty"><span class="bar-label">Public Health</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">22% · 163 open</span></div>
-    <div class="bar-row" role="listitem" title="Public Safety Administration: 65 open seats vs 293 current employees, so about 18% of seats are empty"><span class="bar-label">Public Safety Administration</span><span class="bar-track"><span class="bar" style="width:83.1%"></span></span><span class="bar-value">18% · 65 open</span></div>
-    <div class="bar-row" role="listitem" title="Buildings: 43 open seats vs 235 current employees, so about 15% of seats are empty"><span class="bar-label">Buildings</span><span class="bar-track"><span class="bar" style="width:70.8%"></span></span><span class="bar-value">15% · 43 open</span></div>
-    <div class="bar-row" role="listitem" title="Emergency Mgmt &amp; Communications: 151 open seats vs 883 current employees, so about 15% of seats are empty"><span class="bar-label">Emergency Mgmt & Communications</span><span class="bar-track"><span class="bar" style="width:66.8%"></span></span><span class="bar-value">15% · 151 open</span></div>
-    <div class="bar-row" role="listitem" title="Water Management: 285 open seats vs 2,036 current employees, so about 12% of seats are empty"><span class="bar-label">Water Management</span><span class="bar-track"><span class="bar" style="width:56.2%"></span></span><span class="bar-value">12% · 285 open</span></div>
-    <div class="bar-row" role="listitem" title="Aviation: 300 open seats vs 2,299 current employees, so about 12% of seats are empty"><span class="bar-label">Aviation</span><span class="bar-track"><span class="bar" style="width:52.8%"></span></span><span class="bar-value">12% · 300 open</span></div>
-    <div class="bar-row" role="listitem" title="Fleet &amp; Facility Mgmt: 111 open seats vs 886 current employees, so about 11% of seats are empty"><span class="bar-label">Fleet & Facility Mgmt</span><span class="bar-track"><span class="bar" style="width:51.0%"></span></span><span class="bar-value">11% · 111 open</span></div>
-    <div class="bar-row" role="listitem" title="Transportation (CDOT): 148 open seats vs 1,301 current employees, so about 10% of seats are empty"><span class="bar-label">Transportation (CDOT)</span><span class="bar-track"><span class="bar" style="width:46.7%"></span></span><span class="bar-value">10% · 148 open</span></div>
-    <div class="bar-row" role="listitem" title="Law: 40 open seats vs 366 current employees, so about 10% of seats are empty"><span class="bar-label">Law</span><span class="bar-track"><span class="bar" style="width:45.1%"></span></span><span class="bar-value">10% · 40 open</span></div>
-    <div class="bar-row" role="listitem" title="Finance: 59 open seats vs 545 current employees, so about 10% of seats are empty"><span class="bar-label">Finance</span><span class="bar-track"><span class="bar" style="width:44.7%"></span></span><span class="bar-value">10% · 59 open</span></div>
-    <div class="bar-row" role="listitem" title="Fire: 492 open seats vs 4,626 current employees, so about 10% of seats are empty"><span class="bar-label">Fire</span><span class="bar-track"><span class="bar" style="width:44.0%"></span></span><span class="bar-value">10% · 492 open</span></div>
-    <div class="bar-row" role="listitem" title="Police: 1,283 open seats vs 12,275 current employees, so about 9% of seats are empty"><span class="bar-label">Police</span><span class="bar-track"><span class="bar" style="width:43.3%"></span></span><span class="bar-value">9% · 1,283 open</span></div>
-    <div class="bar-row" role="listitem" title="Public Library: 111 open seats vs 1,064 current employees, so about 9% of seats are empty"><span class="bar-label">Public Library</span><span class="bar-track"><span class="bar" style="width:43.2%"></span></span><span class="bar-value">9% · 111 open</span></div>
-    <div class="bar-row" role="listitem" title="Family &amp; Support Services: 47 open seats vs 581 current employees, so about 7% of seats are empty"><span class="bar-label">Family & Support Services</span><span class="bar-track"><span class="bar" style="width:34.3%"></span></span><span class="bar-value">7% · 47 open</span></div>
-    <div class="bar-row" role="listitem" title="Streets &amp; Sanitation: 159 open seats vs 2,112 current employees, so about 7% of seats are empty"><span class="bar-label">Streets & Sanitation</span><span class="bar-track"><span class="bar" style="width:32.0%"></span></span><span class="bar-value">7% · 159 open</span></div>
-    <div class="bar-row" role="listitem" title="City Council: 18 open seats vs 408 current employees, so about 4% of seats are empty"><span class="bar-label">City Council</span><span class="bar-track"><span class="bar" style="width:19.3%"></span></span><span class="bar-value">4% · 18 open</span></div>
+    <div class="bar-row" role="listitem" title="Public Health: 163 open positions and 583 current employees, so about 22% of positions are open"><span class="bar-label">Public Health</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">22% · 163 open</span></div>
+    <div class="bar-row" role="listitem" title="Public Safety Administration: 65 open positions and 293 current employees, so about 18% of positions are open"><span class="bar-label">Public Safety Administration</span><span class="bar-track"><span class="bar" style="width:83.1%"></span></span><span class="bar-value">18% · 65 open</span></div>
+    <div class="bar-row" role="listitem" title="Buildings: 43 open positions and 235 current employees, so about 15% of positions are open"><span class="bar-label">Buildings</span><span class="bar-track"><span class="bar" style="width:70.8%"></span></span><span class="bar-value">15% · 43 open</span></div>
+    <div class="bar-row" role="listitem" title="Emergency Mgmt &amp; Communications: 151 open positions and 883 current employees, so about 15% of positions are open"><span class="bar-label">Emergency Mgmt & Communications</span><span class="bar-track"><span class="bar" style="width:66.8%"></span></span><span class="bar-value">15% · 151 open</span></div>
+    <div class="bar-row" role="listitem" title="Water Management: 285 open positions and 2,036 current employees, so about 12% of positions are open"><span class="bar-label">Water Management</span><span class="bar-track"><span class="bar" style="width:56.2%"></span></span><span class="bar-value">12% · 285 open</span></div>
+    <div class="bar-row" role="listitem" title="Aviation: 300 open positions and 2,299 current employees, so about 12% of positions are open"><span class="bar-label">Aviation</span><span class="bar-track"><span class="bar" style="width:52.8%"></span></span><span class="bar-value">12% · 300 open</span></div>
+    <div class="bar-row" role="listitem" title="Fleet &amp; Facility Mgmt: 111 open positions and 886 current employees, so about 11% of positions are open"><span class="bar-label">Fleet & Facility Mgmt</span><span class="bar-track"><span class="bar" style="width:51.0%"></span></span><span class="bar-value">11% · 111 open</span></div>
+    <div class="bar-row" role="listitem" title="Transportation (CDOT): 148 open positions and 1,301 current employees, so about 10% of positions are open"><span class="bar-label">Transportation (CDOT)</span><span class="bar-track"><span class="bar" style="width:46.7%"></span></span><span class="bar-value">10% · 148 open</span></div>
+    <div class="bar-row" role="listitem" title="Law: 40 open positions and 366 current employees, so about 10% of positions are open"><span class="bar-label">Law</span><span class="bar-track"><span class="bar" style="width:45.1%"></span></span><span class="bar-value">10% · 40 open</span></div>
+    <div class="bar-row" role="listitem" title="Finance: 59 open positions and 545 current employees, so about 10% of positions are open"><span class="bar-label">Finance</span><span class="bar-track"><span class="bar" style="width:44.7%"></span></span><span class="bar-value">10% · 59 open</span></div>
+    <div class="bar-row" role="listitem" title="Fire: 492 open positions and 4,626 current employees, so about 10% of positions are open"><span class="bar-label">Fire</span><span class="bar-track"><span class="bar" style="width:44.0%"></span></span><span class="bar-value">10% · 492 open</span></div>
+    <div class="bar-row" role="listitem" title="Police: 1,283 open positions and 12,275 current employees, so about 9% of positions are open"><span class="bar-label">Police</span><span class="bar-track"><span class="bar" style="width:43.3%"></span></span><span class="bar-value">9% · 1,283 open</span></div>
+    <div class="bar-row" role="listitem" title="Public Library: 111 open positions and 1,064 current employees, so about 9% of positions are open"><span class="bar-label">Public Library</span><span class="bar-track"><span class="bar" style="width:43.2%"></span></span><span class="bar-value">9% · 111 open</span></div>
+    <div class="bar-row" role="listitem" title="Family &amp; Support Services: 47 open positions and 581 current employees, so about 7% of positions are open"><span class="bar-label">Family & Support Services</span><span class="bar-track"><span class="bar" style="width:34.3%"></span></span><span class="bar-value">7% · 47 open</span></div>
+    <div class="bar-row" role="listitem" title="Streets &amp; Sanitation: 159 open positions and 2,112 current employees, so about 7% of positions are open"><span class="bar-label">Streets & Sanitation</span><span class="bar-track"><span class="bar" style="width:32.0%"></span></span><span class="bar-value">7% · 159 open</span></div>
+    <div class="bar-row" role="listitem" title="City Council: 18 open positions and 408 current employees, so about 4% of positions are open"><span class="bar-label">City Council</span><span class="bar-track"><span class="bar" style="width:19.3%"></span></span><span class="bar-value">4% · 18 open</span></div>
   </div>
-  <p class="chart-foot">Estimated share = open seats ÷ (current employees + open seats). Public Health stands out: roughly 1 in 5 seats is empty. Police has the most open seats by count (1,283).</p>
+  <p class="chart-foot">Estimated share = open positions ÷ (current employees + open positions), for the Nov 30, 2026 report only. Public Health has the highest share, about 22%. Police has the most open positions by count (1,283). A single month shows a snapshot, not a trend.</p>
   <p class="chart-source">Source: City of Chicago Data Portal, <a href="https://data.cityofchicago.org/d/9v3e-pcjs">Workforce Vacancies</a> (report dated Nov 30, 2026); employee counts from City of Chicago Data Portal, <a href="https://data.cityofchicago.org/d/xzkq-xp2w">Current Employee Names, Salaries, and Position Titles</a>.</p>
 </figure>
       </article>
@@ -146,17 +145,17 @@
         <h3>What we add or calculate</h3>
         <ul class="plain-list">
           <li><b>Share of staff in the biggest departments</b> <span class="tech">department_concentration_ratio</span></li>
-          <li><b>Empty-job warning flag</b> for departments with unusually many open seats <span class="tech">vacancy_pressure_flag</span></li>
-          <li><b>Watch list</b> of departments to keep an eye on <span class="tech">operational_watchlist</span></li>
+          <li><b>Open-position share</b> for each department and year <span class="tech">open_position_share</span></li>
+          <li><b>Year-over-year change</b> in headcount for each department <span class="tech">headcount_change_yoy</span></li>
         </ul>
       </article>
     </section>
     <section class="paper">
       <h3>How to read this page</h3>
       <ul>
-        <li>A big department is not automatically a risky one, but the City depends on it heavily.</li>
-        <li>Many empty jobs can point to hiring delays, staff burnout or difficulty keeping services running.</li>
-        <li>We look at both counts and percentages so large departments aren't flagged just for being large.</li>
+        <li>Department size reflects the services it provides; bigger is neither better nor worse.</li>
+        <li>Open positions have many ordinary causes, such as retirements, new budget lines, seasonal hiring and positions held open by design, and the records don't say which applies.</li>
+        <li>We show both counts and percentages so departments of different sizes are described fairly.</li>
       </ul>
     </section>
     <section class="paper keep-in-mind">
@@ -168,7 +167,7 @@
   <footer class="site-footer">
     <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p>An independent portfolio study by Amanda Paccha, built only from public City of Chicago information. It describes patterns; it does not evaluate the City, its departments or its employees.</p>
       <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>

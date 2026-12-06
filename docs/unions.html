@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pay &amp; unions | Chicago Workforce Risk &amp; Classification Analysis</title>
-  <meta name="description" content="A plain-language look at the City of Chicago workforce using only public records: where jobs sit, where seats are empty, how jobs are named and paid, and where a closer look may help." />
+  <title>Pay &amp; unions | How a City Workforce Changes Over Time: Chicago</title>
+  <meta name="description" content="An observational, plain-language look at how the City of Chicago's municipal workforce is organized and how it changes over time, using only public records: where jobs sit, how roles are named and paid, and how staffing shifts from year to year." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
@@ -16,11 +16,10 @@
     <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
     <div class="container header-inner">
       <div class="title-paper">
-        <p class="site-kicker">Project10 &middot; Built from public records</p>
-        <h1 class="site-title"><a href="index.html">Chicago Workforce Risk &amp; Classification Analysis</a></h1>
+        <p class="site-kicker">A public-records study &middot; Municipal workforce change</p>
+        <h1 class="site-title"><a href="index.html">How a City Workforce Changes Over Time: Chicago</a></h1>
         <p class="site-subtitle">
-          Who works for the City of Chicago, where jobs are going unfilled, and whether similar jobs are
-          named and paid consistently, explained in plain language.
+          How a large city's workforce is organized, how its roles are named and paid, and how it shifts from year to year, described from public records in plain language.
         </p>
       </div>
     </div>
@@ -32,9 +31,9 @@
           <li><a href="workforce.html" style="--dot:var(--leaf)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
           <li><a href="classification.html" style="--dot:var(--sage)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
           <li><a href="unions.html" style="--dot:var(--powder)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
-          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Costs</a></li>
-          <li><a href="governance.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Rules &amp; oversight</a></li>
-          <li><a href="structure.html" style="--dot:var(--cornflower)"><span class="dot" aria-hidden="true"></span>2022 changes</a></li>
+          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Payroll</a></li>
+          <li><a href="governance.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Hiring rules</a></li>
+          <li><a href="structure.html" style="--dot:var(--cornflower)"><span class="dot" aria-hidden="true"></span>Shifts over time</a></li>
           <li><a href="methods.html" style="--dot:var(--steel)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
           <li><a href="sources.html" style="--dot:#cfdde6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
           <li><a href="glossary.html" style="--dot:#e9edb0"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
@@ -50,7 +49,7 @@
       <p class="in-short"><b>In short:</b> Many City jobs are covered by union contracts (<a class="term" href="glossary.html#cba" data-tip="A contract between the City and a union that sets pay, benefits and working rules for the workers it covers.">collective bargaining agreements</a>) and official <a class="term" href="glossary.html#pay-grade" data-tip="A published table that sets the pay range or steps for a group of jobs.">pay grades</a>. We use those public documents to understand why pay looks the way it does.</p>
       <div class="why">
         <h3>Why this matters</h3>
-        <p>Salaries alone don't tell the whole story. A pay gap between two similar jobs might be explained by different contracts or pay steps. Knowing this keeps comparisons fair and avoids false alarms.</p>
+        <p>Salaries alone don't tell the whole story. A pay gap between two similar jobs might be explained by different contracts or pay steps. Reading pay alongside these documents keeps comparisons accurate.</p>
       </div>
     </section>
     <h2 class="section-title">What we're measuring</h2>
@@ -102,11 +101,11 @@
       <article class="paper">
         <h3>What we add or calculate</h3>
         <ul class="plain-list">
-          <li><b>Union contract link</b> where the public record supports it <span class="tech">bargaining_context_flag</span></li>
+          <li><b>Union contract link</b> where the public record supports it <span class="tech">bargaining_context</span></li>
           <li><b>Pay table reference</b> for each job group <span class="tech">pay_schedule_reference</span></li>
           <li><b>Pay grade or band</b> <span class="tech">pay_grade_or_band_reference</span></li>
-          <li><b>Needs human check</b> flag <span class="tech">manual_review_required</span></li>
-          <li><b>Pay structure complexity</b> score <span class="tech">compensation_structure_signal</span></li>
+          <li><b>Matched by hand</b> note <span class="tech">manual_match</span></li>
+          <li><b>Number of pay structures</b> per job group <span class="tech">pay_structure_count</span></li>
         </ul>
       </article>
     </section>
@@ -127,7 +126,7 @@
   <footer class="site-footer">
     <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
-      <p>Project10 &middot; A portfolio project by Amanda Paccha, built only from public City of Chicago information.</p>
+      <p>An independent portfolio study by Amanda Paccha, built only from public City of Chicago information. It describes patterns; it does not evaluate the City, its departments or its employees.</p>
       <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
