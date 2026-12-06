@@ -12,7 +12,7 @@
 </head>
 <body class="tone-workforce">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header compact">
     <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
     <div class="container header-inner">
       <div class="title-paper">
@@ -29,57 +29,35 @@
         <ul>
           <li><a href="index.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Summary</a></li>
           <li><a href="workforce.html" style="--dot:var(--leaf)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
-          <li><a href="classification.html" style="--dot:var(--sage)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
-          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Payroll</a></li>
-          <li><a href="index.html#detail" style="--dot:#cfdde6"><span class="dot" aria-hidden="true"></span>More detail</a></li>
+          <li><a href="pay.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Job titles &amp; pay</a></li>
         </ul>
       </div>
     </nav>
   </header>
 
   <main id="main" class="container page-shell">
-    <section class="paper stacked intro">
-      <p class="eyebrow">Part 1 &middot; Workforce</p>
-      <h2>Where do City employees work, and how does staffing change over time?</h2>
-      <p class="in-short"><b>In short:</b> We count how many people work in each City department, how many budgeted positions are open (called <a class="term" href="glossary.html#vacancy" data-tip="A budgeted position that nobody currently holds, such as a new role or one left by a retirement.">vacancies</a>), and how both change from year to year.</p>
-      <div class="why">
-        <h3>Why this matters</h3>
-        <p>Every large employer has open positions as people retire, move on and new roles are created. Seeing how staff are spread across departments, and how that changes from year to year, shows how the City has organized its work over time.</p>
-      </div>
+    <section class="paper stacked intro report-lead">
+      <p class="eyebrow">Page 2 of 3 &middot; Workforce</p>
+      <h2>Where people work, and where positions are open</h2>
+      <p class="in-short"><b>In short:</b> Most City employees work in a handful of large departments. Across departments, the share of budgeted positions that are open ranges widely, from about 4% to 22%.</p>
     </section>
-    <h2 class="section-title">What we're measuring</h2>
-    <p class="section-lead">Headline numbers from the City’s latest published lists.</p>
-    <section class="grid four">
-      <article class="paper measure">
-        <span class="label">Total employees</span>
-        <p class="question">How many people are on the City's published employee list?</p>
-        <strong class="value">32,165</strong>
-        <span class="badge fact">Fact</span>
-      </article>
-      <article class="paper measure">
-        <span class="label">Number of departments</span>
-        <p class="question">How many different departments appear in the list?</p>
-        <strong class="value">39</strong>
-        <span class="badge fact">Fact</span>
-      </article>
-      <article class="paper measure">
-        <span class="label">Open-position share</span>
-        <p class="question">What share of budgeted positions are open at a point in time? (Our <a class="term" href="glossary.html#vacancy-pressure" data-tip="The share of a department's budgeted positions that are open at a given time, shown as a count and a percentage.">vacancy pressure</a> measure.)</p>
-        <strong class="value">About 11% open (Nov 2026)</strong>
-        <span class="badge reasoned">Reasoned</span>
-      </article>
-      <article class="paper measure">
-        <span class="label">Biggest departments' share</span>
-        <p class="question">What share of all employees work in the largest few departments? (Their <a class="term" href="glossary.html#concentration" data-tip="How much of the total (people or pay) sits in just a few departments or job types.">concentration</a>.)</p>
-        <strong class="value">60% in the top 3</strong>
-        <span class="badge fact">Fact</span>
-      </article>
+    <section class="grid four kpis">
+      <article class="paper measure"><span class="label">Employees</span><strong class="value">32,165</strong><p class="question">on the published list</p></article>
+      <article class="paper measure"><span class="label">Departments</span><strong class="value">39</strong><p class="question">from 1 to 12,275 people</p></article>
+      <article class="paper measure"><span class="label">In Police, Fire and Aviation</span><strong class="value">60%</strong><p class="question">of all employees</p></article>
+      <article class="paper measure"><span class="label">Positions open</span><strong class="value">≈ 11%</strong><p class="question">3,775 open, Nov 30, 2026</p></article>
+    </section>
+    <section class="paper">
+      <h3>Key findings</h3>
+      <ol class="findings">
+        <li><strong>Police alone is 38% of the workforce.</strong> With 12,275 employees it is larger than the next four departments combined.</li>
+        <li><strong>The highest open shares are in civilian departments.</strong> Public Health (about 22%), Public Safety Administration (about 18%) and Buildings (about 15%).</li>
+        <li><strong>Large departments hold most open positions by count.</strong> Police (1,283), Fire (492) and Aviation (300) together account for 55% of all open positions.</li>
+      </ol>
     </section>
     <section class="grid two">
       <article class="paper">
-        <h3>Employees by department</h3>
-        <p>This is the most direct thing the public data can show: a simple count of people in each department. It gives context for everything else on the site.</p>
-        <figure class="chart">
+<figure class="chart">
   <figcaption><strong>Employees in each department</strong><span>Top 10 of 39 departments, plus all others combined. 32,165 employees in total.</span></figcaption>
   <div class="bars" role="list">
     <div class="bar-row" role="listitem" title="Police: 12,275 employees (38.2% of all)"><span class="bar-label">Police</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">12,275</span></div>
@@ -99,9 +77,7 @@
 </figure>
       </article>
       <article class="paper">
-        <h3>Open positions by department</h3>
-        <p>Using the City's list of open positions, we show how many positions are open in each department, both as a number and as a percentage of the department's jobs, and how that compares across years.</p>
-        <figure class="chart">
+<figure class="chart">
   <figcaption><strong>Share of positions that are open, by department</strong><span>Departments with at least 200 people or positions. Bar length shows the estimated share of positions that are open.</span></figcaption>
   <div class="bars" role="list">
     <div class="bar-row" role="listitem" title="Public Health: 163 open positions and 583 current employees, so about 22% of positions are open"><span class="bar-label">Public Health</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">22% · 163 open</span></div>
@@ -126,44 +102,15 @@
 </figure>
       </article>
     </section>
-    <section class="grid two">
-      <article class="paper">
-        <h3>Where the information comes from</h3>
-        <ul class="plain-list">
-          <li><b>Department name</b> for each employee <span class="tech">department</span></li>
-          <li><b>Job title</b> as published <span class="tech">position_title_raw</span></li>
-          <li><b>Salary or hourly pay</b> as published <span class="tech">salary_or_hourly_rate</span></li>
-          <li><b>Number of open jobs</b> from the vacancy list <span class="tech">vacancy_count</span></li>
-        </ul>
-      </article>
-      <article class="paper">
-        <h3>What we add or calculate</h3>
-        <ul class="plain-list">
-          <li><b>Share of staff in the biggest departments</b> <span class="tech">department_concentration_ratio</span></li>
-          <li><b>Open-position share</b> for each department and year <span class="tech">open_position_share</span></li>
-          <li><b>Year-over-year change</b> in headcount for each department <span class="tech">headcount_change_yoy</span></li>
-        </ul>
-      </article>
-    </section>
-    <section class="paper">
-      <h3>How to read this page</h3>
-      <ul>
-        <li>Department size reflects the services it provides; bigger is neither better nor worse.</li>
-        <li>Open positions have many ordinary causes, such as retirements, new budget lines, seasonal hiring and positions held open by design, and the records don't say which applies.</li>
-        <li>We show both counts and percentages so departments of different sizes are described fairly.</li>
-      </ul>
-    </section>
-    <section class="paper keep-in-mind">
-      <h3>Keep in mind</h3>
-      <p>These numbers reflect the City's published lists. They don't show management layers, informal reporting lines or how busy each team really is.</p>
-    </section>
+    <p class="next-page"><a href="pay.html">Page 3: Job titles and pay &rarr;</a></p>
+
   </main>
 
   <footer class="site-footer">
     <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
       <p>An independent portfolio study by Amanda Paccha, built only from public City of Chicago information. It describes patterns; it does not evaluate the City, its departments or its employees.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
+      <p><a href="index.html">Summary</a> &middot; <a href="workforce.html">Workforce</a> &middot; <a href="pay.html">Job titles &amp; pay</a> &middot; <a href="pay.html#about">About the data</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 

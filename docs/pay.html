@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Job titles | How a City Workforce Changes Over Time: Chicago</title>
+  <title>Job titles and pay | How a City Workforce Changes Over Time: Chicago</title>
   <meta name="description" content="An observational, plain-language look at how the City of Chicago's municipal workforce is organized and how it changes over time, using only public records: where jobs sit, how roles are named and paid, and how staffing shifts from year to year." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body class="tone-classification">
+<body class="tone-financial">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header compact">
     <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
     <div class="container header-inner">
       <div class="title-paper">
@@ -29,55 +29,35 @@
         <ul>
           <li><a href="index.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Summary</a></li>
           <li><a href="workforce.html" style="--dot:var(--leaf)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
-          <li><a href="classification.html" style="--dot:var(--sage)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
-          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Payroll</a></li>
-          <li><a href="index.html#detail" style="--dot:#cfdde6"><span class="dot" aria-hidden="true"></span>More detail</a></li>
+          <li><a href="pay.html" style="--dot:var(--hydrangea)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Job titles &amp; pay</a></li>
         </ul>
       </div>
     </nav>
   </header>
 
   <main id="main" class="container page-shell">
-    <section class="paper stacked intro">
-      <p class="eyebrow">Part 2 &middot; Job titles</p>
-      <h2>How are similar jobs named and grouped, and how do titles change?</h2>
-      <p class="in-short"><b>In short:</b> The City's data lists thousands of job titles, and similar jobs are often spelled or labeled differently. We clean up the titles (<a class="term" href="glossary.html#title-standardization" data-tip="Cleaning up job titles so that the same job, written in slightly different ways, is counted as one job.">title standardization</a>), group similar jobs into <a class="term" href="glossary.html#role-group" data-tip="A family of similar jobs grouped together, for example all accountant-type titles, so they can be compared fairly.">role groups</a>, and then compare pay within each group.</p>
-      <div class="why">
-        <h3>Why this matters</h3>
-        <p>Job titles change over time as roles are created, renamed and merged. Grouping similar titles makes it possible to compare like with like and to see how the City's <a class="term" href="glossary.html#classification" data-tip="The official system that sorts jobs into categories, decides what each job is called, and links it to a pay level.">job classification</a> system has developed.</p>
-      </div>
+    <section class="paper stacked intro report-lead">
+      <p class="eyebrow">Page 3 of 3 &middot; Job titles &amp; pay</p>
+      <h2>How jobs are named and paid</h2>
+      <p class="in-short"><b>In short:</b> The City uses 1,202 different job titles, and similar work often appears under several names. Salaries cluster between $100k and $140k, and Police and Fire account for most of the payroll.</p>
     </section>
-    <h2 class="section-title">What we're measuring</h2>
-    <p class="section-lead">Headline numbers so far. Grouping every title is still in progress, so the charts below use “analyst” jobs as a worked example.</p>
-    <section class="grid four">
-      <article class="paper measure">
-        <span class="label">Job titles before cleanup</span>
-        <p class="question">How many different job titles appear in the raw data?</p>
-        <strong class="value">1,202</strong>
-        <span class="badge fact">Fact</span>
-      </article>
-      <article class="paper measure">
-        <span class="label">Job groups after cleanup</span>
-        <p class="question">How many families of similar jobs are left once titles are cleaned and grouped?</p>
-        <span class="status">Analysis in progress</span>
-      </article>
-      <article class="paper measure">
-        <span class="label">Titles needing a human check</span>
-        <p class="question">How many titles couldn't be confidently matched to a group?</p>
-        <span class="status">Analysis in progress</span>
-      </article>
-      <article class="paper measure">
-        <span class="label">Pay range within groups</span>
-        <p class="question">Within each job group, how much does pay vary, from the lowest to the highest?</p>
-        <strong class="value">Analyst example: $55k–$173k</strong>
-        <span class="badge reasoned">Reasoned</span>
-      </article>
+    <section class="grid four kpis">
+      <article class="paper measure"><span class="label">Job titles</span><strong class="value">1,202</strong><p class="question">distinct titles in use</p></article>
+      <article class="paper measure"><span class="label">Analyst titles</span><strong class="value">74</strong><p class="question">for 346 analysts</p></article>
+      <article class="paper measure"><span class="label">Middle salary</span><strong class="value">$100k–$120k</strong><p class="question">salaried employees</p></article>
+      <article class="paper measure"><span class="label">Police and Fire</span><strong class="value">71%</strong><p class="question">of salaried payroll</p></article>
+    </section>
+    <section class="paper">
+      <h3>Key findings</h3>
+      <ol class="findings">
+        <li><strong>One kind of job, many titles.</strong> The 346 analysts sort into 7 job families, each using 7 to 13 different titles.</li>
+        <li><strong>Pay within a family spans a wide range.</strong> Analyst pay runs from $55k to $173k, mostly reflecting seniority from entry-level to chief roles.</li>
+        <li><strong>Payroll follows headcount.</strong> Of $2.88B in published yearly salaries, Police accounts for 50% and Fire for 21%.</li>
+      </ol>
     </section>
     <section class="grid two">
       <article class="paper">
-        <h3>One job, many names</h3>
-        <p>This shows where similar jobs appear under several different titles, which is common in large organizations as roles are added and renamed over the years.</p>
-        <figure class="chart">
+<figure class="chart">
   <figcaption><strong>How many different titles one kind of job uses</strong><span>Example: the 74 job titles that contain the word “analyst”, sorted into 7 plain job families.</span></figcaption>
   <div class="bars" role="list">
     <div class="bar-row" role="listitem" title="Programming &amp; IT: Application/Systems Analyst; Chief Programmer/Analyst; Chief Programmer/Analyst Excluded; Computer Appl Analyst I-Elections; Computer Appl Analyst Ii-Elections; It Security Analyst - Ig; Principal Programmer/Analyst; Programmer/Analyst; Programmer/Analyst - Excld; Security Analyst; Senior Programmer/Analyst; Senior Security Analyst; Sr Programmer/Analyst - Excld"><span class="bar-label">Programming &amp; IT</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">13 titles · 43 people</span></div>
@@ -93,9 +73,7 @@
 </figure>
       </article>
       <article class="paper">
-        <h3>Comparing like with like</h3>
-        <p>We compare pay within cleaned-up job groups rather than raw titles. That way we don't compare jobs that sound alike but aren't, or miss jobs that are the same but named differently.</p>
-        <figure class="chart">
+<figure class="chart">
   <figcaption><strong>Pay range within each analyst family</strong><span>Each bar runs from the lowest to the highest yearly salary in the family. The dot marks the average.</span></figcaption>
   <div class="bars ranges" role="list">
     <div class="bar-row" role="listitem" title="Programming &amp; IT: lowest $55k, average $123k, highest $170k"><span class="bar-label">Programming &amp; IT</span><span class="bar-track"><span class="range" style="left:9.1%;width:72.2%"></span><span class="avg" style="left:51.8%"></span></span><span class="bar-value">$55k–$170k</span></div>
@@ -114,34 +92,59 @@
     </section>
     <section class="grid two">
       <article class="paper">
-        <h3>Where the information comes from</h3>
-        <ul class="plain-list">
-          <li><b>Job title</b> as published <span class="tech">position_title_raw</span></li>
-          <li><b>Department</b> <span class="tech">department</span></li>
-          <li><b>Salary or hourly pay</b> <span class="tech">salary_or_hourly_rate</span></li>
-          <li><b>City classification and pay-plan documents</b>, where available</li>
-        </ul>
+<figure class="chart">
+  <figcaption><strong>How yearly salaries are spread out</strong><span>24,798 salaried employees, grouped in $20,000 steps.</span></figcaption>
+  <div class="bars" role="list">
+    <div class="bar-row" role="listitem" title="691 salaried employees earn $40k–$60k a year"><span class="bar-label">$40k–$60k</span><span class="bar-track"><span class="bar" style="width:8.4%"></span></span><span class="bar-value">691</span></div>
+    <div class="bar-row" role="listitem" title="2,335 salaried employees earn $60k–$80k a year"><span class="bar-label">$60k–$80k</span><span class="bar-track"><span class="bar" style="width:28.4%"></span></span><span class="bar-value">2,335</span></div>
+    <div class="bar-row" role="listitem" title="2,980 salaried employees earn $80k–$100k a year"><span class="bar-label">$80k–$100k</span><span class="bar-track"><span class="bar" style="width:36.2%"></span></span><span class="bar-value">2,980</span></div>
+    <div class="bar-row" role="listitem" title="8,230 salaried employees earn $100k–$120k a year"><span class="bar-label">$100k–$120k</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">8,230</span></div>
+    <div class="bar-row" role="listitem" title="6,004 salaried employees earn $120k–$140k a year"><span class="bar-label">$120k–$140k</span><span class="bar-track"><span class="bar" style="width:73.0%"></span></span><span class="bar-value">6,004</span></div>
+    <div class="bar-row" role="listitem" title="3,004 salaried employees earn $140k–$160k a year"><span class="bar-label">$140k–$160k</span><span class="bar-track"><span class="bar" style="width:36.5%"></span></span><span class="bar-value">3,004</span></div>
+    <div class="bar-row" role="listitem" title="917 salaried employees earn $160k–$180k a year"><span class="bar-label">$160k–$180k</span><span class="bar-track"><span class="bar" style="width:11.1%"></span></span><span class="bar-value">917</span></div>
+    <div class="bar-row" role="listitem" title="481 salaried employees earn $180k–$200k a year"><span class="bar-label">$180k–$200k</span><span class="bar-track"><span class="bar" style="width:5.8%"></span></span><span class="bar-value">481</span></div>
+    <div class="bar-row" role="listitem" title="111 salaried employees earn $200k–$220k a year"><span class="bar-label">$200k–$220k</span><span class="bar-track"><span class="bar" style="width:1.3%"></span></span><span class="bar-value">111</span></div>
+    <div class="bar-row" role="listitem" title="45 salaried employees earn $220k or more a year"><span class="bar-label">$220k or more</span><span class="bar-track"><span class="bar" style="width:0.6%"></span></span><span class="bar-value">45</span></div>
+  </div>
+  <p class="chart-foot">The middle salary falls in the $100k–$120k range, which is where the largest group of employees sits.</p>
+  <p class="chart-source">Source: City of Chicago Data Portal, <a href="https://data.cityofchicago.org/d/xzkq-xp2w">Current Employee Names, Salaries, and Position Titles</a> (salaried employees only; hourly workers are listed by hourly rate and not included).</p>
+</figure>
       </article>
       <article class="paper">
-        <h3>What we add or calculate</h3>
-        <ul class="plain-list">
-          <li><b>Cleaned-up job title</b> <span class="tech">position_title_standardized</span></li>
-          <li><b>Job group</b> each title belongs to <span class="tech">classification_group</span></li>
-          <li><b>How confident the match is</b>: high, medium or matched by hand <span class="tech">mapping_confidence</span></li>
-        </ul>
+<figure class="chart">
+  <figcaption><strong>Where yearly salary money goes</strong><span>Share of $2.88B in published yearly salaries, by department.</span></figcaption>
+  <div class="bars" role="list">
+    <div class="bar-row" role="listitem" title="Police: $1.44B a year in salaries, 50.2% of the total"><span class="bar-label">Police</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">50.2% · $1.44B</span></div>
+    <div class="bar-row" role="listitem" title="Fire: $597.8M a year in salaries, 20.8% of the total"><span class="bar-label">Fire</span><span class="bar-track"><span class="bar" style="width:41.4%"></span></span><span class="bar-value">20.8% · $597.8M</span></div>
+    <div class="bar-row" role="listitem" title="Aviation: $97.0M a year in salaries, 3.4% of the total"><span class="bar-label">Aviation</span><span class="bar-track"><span class="bar" style="width:6.7%"></span></span><span class="bar-value">3.4% · $97.0M</span></div>
+    <div class="bar-row" role="listitem" title="Public Library: $69.9M a year in salaries, 2.4% of the total"><span class="bar-label">Public Library</span><span class="bar-track"><span class="bar" style="width:4.8%"></span></span><span class="bar-value">2.4% · $69.9M</span></div>
+    <div class="bar-row" role="listitem" title="Public Health: $62.5M a year in salaries, 2.2% of the total"><span class="bar-label">Public Health</span><span class="bar-track"><span class="bar" style="width:4.3%"></span></span><span class="bar-value">2.2% · $62.5M</span></div>
+    <div class="bar-row" role="listitem" title="Emergency Mgmt &amp; Communications: $62.0M a year in salaries, 2.2% of the total"><span class="bar-label">Emergency Mgmt & Communications</span><span class="bar-track"><span class="bar" style="width:4.3%"></span></span><span class="bar-value">2.2% · $62.0M</span></div>
+    <div class="bar-row" role="listitem" title="Finance: $47.5M a year in salaries, 1.7% of the total"><span class="bar-label">Finance</span><span class="bar-track"><span class="bar" style="width:3.3%"></span></span><span class="bar-value">1.7% · $47.5M</span></div>
+    <div class="bar-row" role="listitem" title="Water Management: $47.5M a year in salaries, 1.6% of the total"><span class="bar-label">Water Management</span><span class="bar-track"><span class="bar" style="width:3.3%"></span></span><span class="bar-value">1.6% · $47.5M</span></div>
+    <div class="bar-row" role="listitem" title="All other departments: $447.7M"><span class="bar-label">31 other departments</span><span class="bar-track"><span class="bar" style="width:31.0%"></span></span><span class="bar-value">15.6% · $447.7M</span></div>
+  </div>
+  <p class="chart-foot">Police and Fire together account for 71% of salaried payroll.</p>
+  <p class="chart-source">Source: City of Chicago Data Portal, <a href="https://data.cityofchicago.org/d/xzkq-xp2w">Current Employee Names, Salaries, and Position Titles</a> (salaried employees only).</p>
+</figure>
       </article>
     </section>
-    <section class="paper keep-in-mind">
-      <h3>Keep in mind</h3>
-      <p>Title matching involves judgment. Every rule used to group titles is written down on the <a href="methods.html">How it was done</a> page so others can check it.</p>
+    <section class="paper" id="about">
+      <h3>About the data</h3>
+      <ul>
+        <li><strong>Sources:</strong> the City of Chicago Data Portal's <a href="https://data.cityofchicago.org/d/xzkq-xp2w">employee list</a> (names, titles, departments and pay) and <a href="https://data.cityofchicago.org/d/9v3e-pcjs">Workforce Vacancies</a> report dated November 30, 2026.</li>
+        <li><strong>Method:</strong> counts and totals are taken as published. Open-position share is estimated as open positions ÷ (current employees + open positions). Analyst job families were assigned by keyword as a first pass.</li>
+        <li><strong>Limits:</strong> salary figures cover salaried staff only (hourly workers are listed by rate). The two lists were pulled at slightly different times, so totals can differ by about 0.3%. Records show what changed, not why.</li>
+      </ul>
     </section>
+
   </main>
 
   <footer class="site-footer">
     <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
       <p>An independent portfolio study by Amanda Paccha, built only from public City of Chicago information. It describes patterns; it does not evaluate the City, its departments or its employees.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
+      <p><a href="index.html">Summary</a> &middot; <a href="workforce.html">Workforce</a> &middot; <a href="pay.html">Job titles &amp; pay</a> &middot; <a href="pay.html#about">About the data</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 
