@@ -878,3 +878,54 @@ code {
     grid-row: 2;
   }
 }
+
+/* ---------------- Executive summary ---------------- */
+
+.site-header.compact .header-spacer {
+  height: clamp(60px, 8vw, 110px);
+}
+
+.kpis .measure {
+  gap: 0.15rem;
+}
+
+.kpis .value {
+  font-size: 1.9rem;
+}
+
+.findings {
+  margin: 0;
+  padding-left: 1.3rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.findings li::marker {
+  font-weight: 800;
+  color: var(--tone);
+}
+
+.appendix-links {
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.appendix-links a {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: var(--tone-soft);
+  box-shadow: var(--glow-edge);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.appendix-links a:hover {
+  background: var(--glow-leaf);
+}
