@@ -12,7 +12,7 @@
 </head>
 <body class="tone-home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header compact">
     <img class="strata" src="assets/img/strata.svg" alt="" aria-hidden="true" />
     <div class="container header-inner">
       <div class="title-paper">
@@ -27,128 +27,73 @@
     <nav class="site-nav" aria-label="Site sections">
       <div class="container">
         <ul>
-          <li><a href="index.html" style="--dot:var(--sky)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Home</a></li>
+          <li><a href="index.html" style="--dot:var(--sky)" class="active" aria-current="page"><span class="dot" aria-hidden="true"></span>Summary</a></li>
           <li><a href="workforce.html" style="--dot:var(--leaf)"><span class="dot" aria-hidden="true"></span>Workforce</a></li>
-          <li><a href="classification.html" style="--dot:var(--sage)"><span class="dot" aria-hidden="true"></span>Job titles</a></li>
-          <li><a href="unions.html" style="--dot:var(--powder)"><span class="dot" aria-hidden="true"></span>Pay &amp; unions</a></li>
-          <li><a href="financial.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Payroll</a></li>
-          <li><a href="governance.html" style="--dot:var(--sky)"><span class="dot" aria-hidden="true"></span>Hiring rules</a></li>
-          <li><a href="structure.html" style="--dot:var(--cornflower)"><span class="dot" aria-hidden="true"></span>Shifts over time</a></li>
-          <li><a href="methods.html" style="--dot:var(--steel)"><span class="dot" aria-hidden="true"></span>How it was done</a></li>
-          <li><a href="sources.html" style="--dot:#cfdde6"><span class="dot" aria-hidden="true"></span>Sources</a></li>
-          <li><a href="glossary.html" style="--dot:#e9edb0"><span class="dot" aria-hidden="true"></span>Glossary</a></li>
+          <li><a href="pay.html" style="--dot:var(--hydrangea)"><span class="dot" aria-hidden="true"></span>Job titles &amp; pay</a></li>
         </ul>
       </div>
     </nav>
   </header>
 
   <main id="main" class="container page-shell">
-    <section class="paper stacked intro">
-      <p class="eyebrow">Start here</p>
-      <h2>How does a city's workforce change over time?</h2>
-      <p class="in-short"><b>In short:</b> The City of Chicago publishes lists of its employees, their job titles and pay, and
-        its open positions. This project uses only that <a class="term" href="glossary.html#public-data" data-tip="Information the City publishes for anyone to download, for example on the Chicago Data Portal.">public data</a>, plus budget and policy documents,
-        to describe <strong>how the workforce is shaped and how it shifts</strong>: which departments grow or contract, how roles and job titles evolve, how pay is structured, and how new kinds of work, such as public health and technology roles, appear over time.</p>
-      <div class="why">
-        <h3>Why this matters</h3>
-        <p>City workforces are always changing: in response to budgets, new services, retirements, labor agreements and events like the pandemic. Describing those changes clearly, with public sources, helps residents, students and planners understand how municipal government adapts over time.</p>
-      </div>
+    <section class="paper stacked intro report-lead">
+      <p class="eyebrow">Page 1 of 3 &middot; Summary &middot; data as of November 2026</p>
+      <h2>Chicago's City workforce at a glance</h2>
+      <p class="in-short"><b>In short:</b> The City employs <strong>32,165 people</strong> across 39 departments, and more than half of them work in Police or Fire. About <strong>1 in 10 budgeted positions is open</strong>, and the open share is highest in some smaller civilian departments.</p>
     </section>
-
+    <section class="grid four kpis">
+      <article class="paper measure"><span class="label">Employees</span><strong class="value">32,165</strong><p class="question">across 39 departments</p></article>
+      <article class="paper measure"><span class="label">In the 3 largest departments</span><strong class="value">60%</strong><p class="question">Police, Fire and Aviation</p></article>
+      <article class="paper measure"><span class="label">Positions open</span><strong class="value">≈ 11%</strong><p class="question">3,775 open positions</p></article>
+      <article class="paper measure"><span class="label">Middle salary</span><strong class="value">$100k–$120k</strong><p class="question">salaried employees</p></article>
+    </section>
+    <section class="paper">
+      <h3>Key findings</h3>
+      <ol class="findings">
+        <li><strong>The workforce is concentrated in public safety.</strong> Police and Fire make up 53% of employees and 71% of salaried payroll.</li>
+        <li><strong>Open positions are uneven across departments.</strong> Overall about 11% are open, from about 4% to 22% among larger departments. <a href="workforce.html">See page 2</a>.</li>
+        <li><strong>Similar work goes by many names.</strong> The employee list uses 1,202 job titles; 346 analysts alone are spread across 74. <a href="pay.html">See page 3</a>.</li>
+        <li><strong>Pay clusters in the middle.</strong> 57% of salaried employees earn between $100k and $140k a year.</li>
+      </ol>
+    </section>
     <section class="grid two">
       <article class="paper">
-        <h3>What this project is</h3>
-        <ul>
-          <li>An observational, step-by-step look at public City records.</li>
-          <li>A description of how staffing, roles and pay structures change from year to year, with every assumption written down.</li>
-          <li>A demonstration of how an analyst can work carefully with imperfect, real-world public data.</li>
-        </ul>
+<figure class="chart">
+  <figcaption><strong>Where City employees work</strong><span>32,165 employees in 39 departments.</span></figcaption>
+  <div class="bars" role="list">
+    <div class="bar-row" role="listitem" title="Police: 12,275 employees (38.2%)"><span class="bar-label">Police</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">12,275</span></div>
+    <div class="bar-row" role="listitem" title="Fire: 4,626 employees (14.4%)"><span class="bar-label">Fire</span><span class="bar-track"><span class="bar" style="width:37.7%"></span></span><span class="bar-value">4,626</span></div>
+    <div class="bar-row" role="listitem" title="Aviation: 2,299 employees (7.1%)"><span class="bar-label">Aviation</span><span class="bar-track"><span class="bar" style="width:18.7%"></span></span><span class="bar-value">2,299</span></div>
+    <div class="bar-row" role="listitem" title="Streets &amp; Sanitation: 2,112 employees (6.6%)"><span class="bar-label">Streets & Sanitation</span><span class="bar-track"><span class="bar" style="width:17.2%"></span></span><span class="bar-value">2,112</span></div>
+    <div class="bar-row" role="listitem" title="Water Management: 2,036 employees (6.3%)"><span class="bar-label">Water Management</span><span class="bar-track"><span class="bar" style="width:16.6%"></span></span><span class="bar-value">2,036</span></div>
+    <div class="bar-row" role="listitem" title="Transportation (CDOT): 1,301 employees (4.0%)"><span class="bar-label">Transportation (CDOT)</span><span class="bar-track"><span class="bar" style="width:10.6%"></span></span><span class="bar-value">1,301</span></div>
+    <div class="bar-row" role="listitem" title="33 other departments: 7,516 employees"><span class="bar-label">33 other departments</span><span class="bar-track"><span class="bar" style="width:61.2%"></span></span><span class="bar-value">7,516</span></div>
+  </div>
+  <p class="chart-source">Source: City of Chicago Data Portal, <a href="https://data.cityofchicago.org/d/xzkq-xp2w">Current Employee Names, Salaries, and Position Titles</a>.</p>
+</figure>
       </article>
       <article class="paper">
-        <h3>What this project is not</h3>
+        <h3>What comes next</h3>
         <ul>
-          <li>Not based on private or internal City systems or org charts.</li>
-          <li>Not an evaluation, rating, audit or legal finding about the City or any department.</li>
-          <li>Not a judgment about any individual employee.</li>
+          <li><strong>Year-over-year view:</strong> compare these figures with earlier years to show how departments grow or shrink.</li>
+          <li><strong>Pay structure:</strong> link job titles to union contracts and official pay tables.</li>
+          <li><strong>2020–2022 shifts:</strong> trace the growth of public health and technology roles.</li>
         </ul>
+        <div class="why">
+          <h3>Keep in mind</h3>
+          <p>These figures are a snapshot from the City's published lists. They describe <em>what</em> the workforce looks like, not <em>why</em>, and are not an evaluation of any department or employee.</p>
+        </div>
       </article>
     </section>
+    <p class="next-page"><a href="workforce.html">Page 2: Workforce and open positions &rarr;</a></p>
 
-    <h2 class="section-title">The six questions this site explores</h2>
-    <p class="section-lead">Each part of the site answers one plain question. Pick any one to start, or read them in order.</p>
-    <section class="grid three">
-      <a class="paper topic tone-workforce" href="workforce.html">
-        <span class="num">Part 1</span>
-        <h3>Workforce</h3>
-        <p>Where do City employees work, and how does staffing in each department change over time?</p>
-        <span class="go">Read this part &rarr;</span>
-      </a>
-      <a class="paper topic tone-classification" href="classification.html">
-        <span class="num">Part 2</span>
-        <h3>Job titles</h3>
-        <p>How are similar jobs named and grouped across departments, and how do titles evolve?</p>
-        <span class="go">Read this part &rarr;</span>
-      </a>
-      <a class="paper topic tone-unions" href="unions.html">
-        <span class="num">Part 3</span>
-        <h3>Pay &amp; unions</h3>
-        <p>How do union contracts and official pay tables shape what people earn?</p>
-        <span class="go">Read this part &rarr;</span>
-      </a>
-      <a class="paper topic tone-financial" href="financial.html">
-        <span class="num">Part 4</span>
-        <h3>Payroll</h3>
-        <p>How is payroll spread across departments and job groups, and how does that shift?</p>
-        <span class="go">Read this part &rarr;</span>
-      </a>
-      <a class="paper topic tone-governance" href="governance.html">
-        <span class="num">Part 5</span>
-        <h3>Hiring rules</h3>
-        <p>How do the City's public hiring rules sort jobs into categories?</p>
-        <span class="go">Read this part &rarr;</span>
-      </a>
-      <a class="paper topic tone-structure" href="structure.html">
-        <span class="num">Part 6</span>
-        <h3>Shifts over time</h3>
-        <p>How did the workforce shift around 2020–2022, as public health and technology roles grew?</p>
-        <span class="go">Read this part &rarr;</span>
-      </a>
-    </section>
-
-    <section class="paper">
-      <h3>How to read the findings</h3>
-      <p>Not every finding is equally certain. Each one is labeled with how sure we can be:</p>
-      <ul class="plain-list">
-        <li><span class="badge fact">Fact</span> Taken straight from the City's published data, unchanged.</li>
-        <li><span class="badge reasoned">Reasoned</span> Based on clear, written-down rules, such as grouping similar job titles together.</li>
-        <li><span class="badge early">Early read</span> An informed estimate drawn from budgets and reports. Useful as a clue, not as proof.</li>
-      </ul>
-    </section>
-
-    <section class="paper">
-      <h3>What we follow over time</h3>
-      <p>Rather than scoring departments, the study follows four descriptive measures from year to year. Each is reported on its own, as it is, with no ranking.</p>
-      <div class="formula" aria-label="Measures followed over time: headcount by department, open-position share, variety of job titles, and new kinds of roles">
-        <span class="f1">Headcount by department</span><span class="plus">&middot;</span>
-        <span class="f2">Open-position share</span><span class="plus">&middot;</span>
-        <span class="f3">Variety of job titles</span><span class="plus">&middot;</span>
-        <span class="f4">New kinds of roles</span>
-      </div>
-      <p><span class="status">Analysis in progress</span> Year-by-year figures will appear here once the underlying numbers are finished.
-        See <a href="methods.html">How it was done</a> for details.</p>
-    </section>
-
-    <section class="paper keep-in-mind">
-      <h3>Keep in mind</h3>
-      <p>Findings on this site are <strong>observations</strong> about patterns in public records. Changes in staffing, titles or pay usually reflect budgets, policy choices, labor agreements and outside events, and the records alone can't say why a change happened. Nothing here describes the City's full internal structure or makes legal conclusions.</p>
-    </section>
   </main>
 
   <footer class="site-footer">
     <img class="footer-strata" src="assets/img/strata-footer.svg" alt="" aria-hidden="true" />
     <div class="container">
       <p>An independent portfolio study by Amanda Paccha, built only from public City of Chicago information. It describes patterns; it does not evaluate the City, its departments or its employees.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="sources.html">Sources</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
+      <p><a href="index.html">Summary</a> &middot; <a href="workforce.html">Workforce</a> &middot; <a href="pay.html">Job titles &amp; pay</a> &middot; <a href="pay.html#about">About the data</a> &middot; <a href="https://github.com/amandapacchacommunity/advancement-portfolio-analytics-suite">GitHub</a></p>
     </div>
   </footer>
 
