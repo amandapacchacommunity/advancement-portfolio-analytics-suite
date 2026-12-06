@@ -36,7 +36,7 @@ Changes in staffing, titles or pay usually reflect budgets, policy choices, labo
 The site structure, methods and sources are in place. Numbers and charts marked "Analysis in progress" will be added as the analysis is completed.
 
 ## Repository layout
-- `docs/`: the GitHub Pages site (HTML pages, `assets/css/styles.css`, `assets/img/` paper-layer artwork)
+- `docs/`: the GitHub Pages site (HTML pages, `assets/css/styles.css`, `assets/img/` paper-layer artwork in a hydrangea palette)
 - `index.html`: redirects to `docs/`
 
 ## Author
