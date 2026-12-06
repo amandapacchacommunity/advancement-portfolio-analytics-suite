@@ -731,3 +731,150 @@ code {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------------- Charts ---------------- */
+
+.measure .value {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: var(--ink);
+  margin-top: 0.3rem;
+}
+
+.measure .badge {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.chart {
+  margin: 1.1rem 0 0;
+  --chart-ink: #3f7aa3;
+}
+
+.chart figcaption strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.chart figcaption span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+
+.bars {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(7rem, 36%) 1fr auto;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.12rem 0.3rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+}
+
+.bar-row:hover {
+  background: var(--tone-soft);
+}
+
+.bar-label {
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.bar-value {
+  color: var(--text);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-size: 0.84rem;
+}
+
+.bar-track {
+  position: relative;
+  height: 14px;
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0) 60%),
+    var(--chart-ink);
+}
+
+.bar-row:hover .bar,
+.bar-row:hover .range {
+  background-color: #2b5f84;
+}
+
+.ranges .bar-track {
+  background: linear-gradient(90deg, var(--line), var(--line)) center / 100% 1px no-repeat;
+}
+
+.range {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  border-radius: 4px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0) 60%),
+    var(--chart-ink);
+  background-color: var(--chart-ink);
+}
+
+.avg {
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+}
+
+.bar-row.axis:hover {
+  background: none;
+}
+
+.tick {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.chart-foot {
+  margin: 0.8rem 0 0.2rem;
+  font-size: 0.92rem;
+  color: var(--text) !important;
+}
+
+.chart-source {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+@media (max-width: 560px) {
+  .bar-row {
+    grid-template-columns: 1fr auto;
+    row-gap: 0.2rem;
+    padding: 0.3rem;
+  }
+
+  .bar-row .bar-track {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
