@@ -1,5 +1,7 @@
 # How a City Workforce Changes Over Time: Chicago
 
+<a href="https://amandapacchacommunity.github.io/resume2026/portfolio.html"><img src="assets/amanda-paccha-mark.svg" alt="Amanda Paccha logo" width="24" height="24" align="absmiddle"></a> by [Amanda Paccha](https://amandapacchacommunity.github.io/resume2026/portfolio.html). See more of my work in the [portfolio](https://amandapacchacommunity.github.io/resume2026/portfolio.html).
+
 **Live site:** https://amandapacchacommunity.github.io/advancement-portfolio-analytics-suite/docs/
 
 ## Overview
